@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "papers": [
   {
    "pmid": "",
@@ -71,6 +71,490 @@
    "added": "2026-11-23"
   },
   {
+   "pmid": "43071599",
+   "doi": "",
+   "pmcid": "",
+   "title": "Emergency department management of pediatric traumatic arrest.",
+   "title_zh": "",
+   "abstract": "More than 20% of pediatric out-of-hospital arrests are secondary to trauma. It is uncommon for children with traumatic arrest to regain spontaneous circulation, with reported mortality rates typically >90%. Hemorrhage control, early blood administration, and evaluation for reversible causes of arrest should be prioritized. Clinicians should avoid prolongation of resuscitation when efforts are unlikely to be successful, such as when patients have unwitnessed arrest or no signs of life on initial evaluation. This review discusses the most common reversible causes of traumatic arrest as well as important and controversial aspects of treatment, including resuscitative endovascular balloon occlusion of the aorta and emergency department resuscitative thoracotomy. It also addresses which patients are most likely to benefit from resuscitation, how to decide when to terminate resuscitation, and how to debrief after resuscitation.",
+   "abstract_zh": "",
+   "journal": "Pediatr Emerg Med Pract",
+   "date": "2026-12-01",
+   "authors": "Wiltjer R 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071599/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43094267",
+   "doi": "10.1111/jep.70746",
+   "pmcid": "",
+   "title": "Expert-Selected Camera Viewpoints for Dispatcher-Assisted BLS: A Delphi Consensus Study.",
+   "title_zh": "",
+   "abstract": "Despite the potential of telephone-guided resuscitation, emergency dispatchers often face challenges in effectively assisting lay rescuers during out-of-hospital cardiac arrest. Being able to see the scene could facilitate more effective remote assistance. However, the optimal camera viewpoint to clearly capture the scene and critical actions-breathing assessment, resuscitation, and AED use-remains unknown. The aim was to identify, through expert consensus on simulated viewpoints, the most suitable fixed camera positions for dispatcher-assisted out-of-hospital cardiac arrest (OHCA) guidance. A modified Delphi was conducted with 30 life support experts through two online questionnaire rounds. In round 1, five feasible camera viewpoints - simulated as a camera integrated into an AED - were evaluated using a split-screen view showing breathing assessment and resuscitation manoeuvres. Agreement on their suitability for five domains (Q1-Breathing assessment, Q2-Chest compressions, Q3-Ventilation, Q4-AED use, Q5-AED positioning) was rated on a 4-point scale. In round 2, the viewpoints with strongest agreement were re-evaluated. In round 1, the strongest consensus was reached for viewpoints #2 and #4. In round 2 there was a strong consensus for both viewpoints (≥ 85% agreement) in Q1 (Vp#2:96%, Vp#4:96%), Q2 (Vp#2:96%, Vp#4:92%) and Q3 (Vp#2:85%, Vp#4:96%). Consensus on AED items was weak (Q4:54% and 62%; Q5, Vp#2:73%), except for AED positioning in Vp#4 (moderate, 77%). Experts perceived two viewpoints as suitable for visualizing selected BLS actions in a simulated setting. These findings reflect expert-perceived suitability in a simulated setting rather than measured performance or clinical outcomes. As AED operation is already supported by the device's own prompts, an AED-i…",
+   "abstract_zh": "",
+   "journal": "J Eval Clin Pract",
+   "date": "2026-12-01",
+   "authors": "Darné M 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43094267/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43106161",
+   "doi": "10.1177/00031348261513502",
+   "pmcid": "",
+   "title": "Determining Current Trends in Prehospital Care of Patients With Penetrating Injuries.",
+   "title_zh": "",
+   "abstract": "IntroductionPrehospital trauma protocols for Emergency Medical Service (EMS) providers may not include separate protocols for patients with penetrating trauma. As a result, treatment priorities may more closely resemble those for patients with blunt injury, ultimately causing delays in definitive care. This study evaluates current practices in prehospital care for patients with penetrating injuries.MethodsA nationwide survey of EMS medical directors was conducted to assess prehospital treatment priorities for patients with penetrating injuries. Data was analyzed using descriptive statistics and univariable analysis and stratified by EMS response volume and geographic location.ResultsA total of 46 EMS medical directors completed the survey, all of whom were physicians with 96% specializing in emergency medicine. Most respondents classified their agencies as suburban (50%) and 63% of respondents reported ≥25,000 yearly scene responses. Separate protocols for penetrating trauma were in place at 17 EMS agencies (37%); this was unaffected by agency location or scene response volume. Blood availability was reported by only 30% of agencies, though 83% had access to tranexamic acid. In general, medical directors prioritized quick transport (\"Load and Go\"), tourniquet placement, and intravenous/intraosseous access over emergent airway access for patients with penetrating trauma.ConclusionA minority of EMS agencies have separate trauma protocols for patients with penetrating injuries. Additionally, these findings reveal variability in life-saving resource availability for those with penetrating injuries, highlighting a need for standardized guidelines to optimize prehospital care for penetrating injuries.",
+   "abstract_zh": "",
+   "journal": "Am Surg",
+   "date": "2026-11-28",
+   "authors": "Sanchez FC 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106161/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43106043",
+   "doi": "10.1080/07853890.2026.2769221",
+   "pmcid": "",
+   "title": "Socioeconomic disparities in sudden cardiac arrest and modeled lifestyle-modification scenarios in Korea: a multicenter case-control study.",
+   "title_zh": "",
+   "abstract": "We examined associations of socioeconomic and household-context indicators with sudden cardiac arrest (SCA), their modeled lifestyle- and disease-associated components, and how lifestyle scenarios altered between-group contrasts. This Korean multicenter case-control study included adults with presumed cardiac out-of-hospital SCA and frequency-matched community controls. Multivariable logistic regression estimated associations with education, insurance, and spousal cohabitation. G-computation with multiple imputation estimated standardized case-probability differences (CPDs) and their components within the case-control sample. Scenarios compared participants meeting ≥2 versus 0 of three study-defined criteria, assuming 20% uptake among eligible participants in the ≥2 group. Confidence intervals (CIs) were conditional on the models and uptake assumption. Among 1,814 cases and 2,644 controls, SCA odds were lower for college or higher versus no formal education (OR, 0.48; 95% CI, 0.30-0.78), National Health Insurance (NHI) versus Medical Aid/no insurance (0.51; 0.39-0.68) and living with versus without a spouse (0.75; 0.57-0.99). Total CPDs were -0.193 (95% CI, -0.258 to -0.127) for education, -0.161 (-0.229 to -0.094) for insurance, and -0.063 (-0.128 to 0.003) for spousal cohabitation. Lifestyle-associated point-estimate shares were 40.1% for education and 13.1% for insurance, and disease-associated shares were 4.8% and 21.6%, respectively. Exercise improvement and the full lifestyle bundle reduced the modeled contrast by 11.7% (95% CI, 7.9%-15.5%) and 27.2% (20.5%-33.8%), respectively. Higher education, NHI coverage, and spousal cohabitation were associated with lower SCA odds. Education and insurance showed distinct modeled lifestyle- and disease-associated profiles. Th…",
+   "abstract_zh": "",
+   "journal": "Ann Med",
+   "date": "2026-11-28",
+   "authors": "Ahn GJ 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106043/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43103577",
+   "doi": "10.1016/j.resuscitation.2026.111417",
+   "pmcid": "",
+   "title": "Coronary artery disease severity in patients with refractory out-of-hospital cardiac arrest: a secondary analysis of the INCEPTION trial.",
+   "title_zh": "",
+   "abstract": "Extracorporeal cardiopulmonary resuscitation (ECPR) can restore circulation in patients with refractory out-of-hospital cardiac arrest (OHCA). Subsequent invasive coronary angiography (ICA) allows the treatment of reversible causes and enables the evaluation of the presence and severity of coronary artery disease, facilitating insights into the cause of refractory arrest. This secondary analysis of the INCEPTION trial, which randomized refractory OHCA patients between ECPR or conventional CPR, included all patients who underwent ICA. Angiograms were reanalyzed following a standardized protocol by two cardiologists, on presence of significant stenoses (>50%), with calculation of the SYNTAX score as a proxy for coronary artery disease severity. Patients were grouped as having \"ROSC\" or \"no-ROSC\", irrespective of the original assignment. In addition, patients with \"no-ROSC\" who had persistent ventricular arrhythmias were compared with those who converted to non-shockable rhythms. We included 73 patients: 29 ROSC and 44 no-ROSC (persistent ventricular arrhythmia, n=10; non-shockable conversion, n=34). No-ROSC patients had more frequent obstructive coronary artery disease (84% versus 66%, p=0.037), were more likely to have at least one acute culprit lesion (52% versus 21%, p=0.009) than ROSC patients, and had a higher SYNTAX score (17 ± 11 versus 10± 9, p=0.002). Lesions were predominantly left-sided. Patients who do not achieve ROSC after refractory OHCA have more complex CAD and present more frequently with obstructive disease and a culprit lesion than patients who achieve ROSC. This seems particularly evident in patients who rapidly convert to a non-shockable rhythm.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-11-27",
+   "authors": "van de Koolwijk AF 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103577/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43103574",
+   "doi": "10.1016/j.resuscitation.2026.111419",
+   "pmcid": "",
+   "title": "Psychological outcomes of spouses of out-of-hospital cardiac arrest survivors according to witnessing and cardiopulmonary resuscitation performance: Results from the cross-sectional DANCAS study.",
+   "title_zh": "",
+   "abstract": "Spouses often witness out-of-hospital cardiac arrest (OHCA) and perform cardiopulmonary resuscitation (CPR), but associations with psychological outcomes remain unclear. The aim was to describe the prevalence of symptoms of anxiety, depression and caregiver strain according to spouses' level of involvement and to investigate associations between involvement and these outcomes. This cross-sectional study used data from spouses participating in the national DANCAS survey. Symptoms of anxiety and depression were assessed using the Hospital Anxiety and Depression Scale, and caregiver strain using the Modified Caregiver Strain Index. Associations between involvement and psychological outcomes were investigated using logistic regression models adjusted for sex, age and employment status. Of 461 spouses, 32% (n=148) reported symptoms of anxiety, 10% (n=44) symptoms of depression and 25% (n=115) caregiver strain. The prevalence of symptoms did not differ significantly across the levels of involvement. In adjusted analyses, witnessing OHCA without performing CPR was associated with higher odds of symptoms of depression compared with not witnessing OHCA (OR 3.18 95% CI 1.38-7.35). No statistically significant associations were observed for symptoms of anxiety or caregiver strain. Symptoms of anxiety and caregiver strain were common across all levels of involvement. Witnessing OHCA without performing CPR was associated with higher odds of symptoms of depression, while no other associations were found. These findings suggest that level of involvement alone may be insufficient to identify spouses at risk of psychological distress.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-11-27",
+   "authors": "Jakobsen MG 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103574/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43103573",
+   "doi": "10.1016/j.resuscitation.2026.111420",
+   "pmcid": "",
+   "title": "Sex Differences in Neurological Outcomes After Out-of-Hospital Cardiac Arrest: Sequential Adjusted Analysis from the JAAM Registry.",
+   "title_zh": "",
+   "abstract": "Sex differences in outcomes after out-of-hospital cardiac arrest (OHCA) remain controversial. We examined sex differences in neurological outcomes after OHCA and explored how the estimated association changed as measured patient, arrest, and treatment characteristics were sequentially included. We conducted a retrospective cohort study using data from the Japan Association for Acute Medicine OHCA Registry (2014-2022). Adult non-traumatic OHCA patients (≥ 18) were included. The primary outcome was favorable neurological outcome (CPC 1-2) at 1 month, and the secondary outcome was 1-month survival. Sequential logistic regression models adjusted for age, arrest characteristics, bystander interventions, initial shockable rhythm, public-access automated external defibrillator (PAD/AED) use, and advanced treatments. Age-stratified post hoc analyses further evaluated PAD/AED use and initial rhythm. Among 65,346 patients (39,576 men and 25,770 women), women had lower crude 1-month favorable neurological outcomes (2.4% vs. 5.4%; p < 0.01) and 1-month survival (4.5% vs. 8.7%; p < 0.01). The crude odds ratio (OR) for 1-month favorable neurological outcome in women versus men was 0.44 (95% CI, 0.40-0.48), compared with 1.00 (95% CI, 0.89-1.12) in the fully adjusted model. Women aged 18-64 years had better neurological outcomes than men when PAD/AED was used (66.7% vs. 49.0%; p < 0.01) or when the initial rhythm was shockable (37.7% vs. 30.0%; p < 0.01), but these differences diminished with age. Women have poorer crude neurological and survival outcomes after OHCA. However, the association between women and favorable neurological outcomes progressively attenuated with the sequential inclusion of measured factors. The causal contributions of individual factors cannot be determined fr…",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-11-27",
+   "authors": "Onoe A 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103573/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43098503",
+   "doi": "10.1016/j.resuscitation.2026.111415",
+   "pmcid": "",
+   "title": "Reversed airflow during asynchronous volume controlled mechanical ventilation in Out-of-Hospital Cardiac Arrest: a physiological observational study.",
+   "title_zh": "",
+   "abstract": "Chest compressions during the inspiratory phase of a ventilation can force air out of the lungs, so-called reversed airflow. Human data on this phenomenon during mechanical ventilation are lacking. We aimed to quantify its frequency and magnitude during asynchronous mechanical ventilation in intubated adult out-of-hospital cardiac arrest patients receiving continuous chest compressions. This single-centre descriptive cross-sectional study used prospectively collected data from patients treated by a physician-staffed prehospital team. After tracheal intubation, patients were ventilated with an Oxylog 3000 transport ventilator in volume-controlled mode without positive end-expiratory pressure, during continuous manual chest compressions. Intratracheal pressures recorded via two catheters allowed calculation of airflow and ventilation parameters during the first minute after intubation. Reversed airflow was defined as expiratory airflow during the inspiratory phase of a mechanical breath. Continuous data are reported as median (first-third quartile). Twelve patients were included (median age 68 years [62-75]; 7 [58.3%] male), of whom 5 (41.7%) achieved sustained return of spontaneous circulation. Reversed airflow occurred in 10 (83.3%; 95% CI 55.2-95.3) patients and in 141 of 172 (82.0%; 95% CI 75.6-87.0) analysed ventilations. The median reversed-airflow volume was 61 mL [42-80] per episode. Median ventilation rate was 14 breaths/min [13-16], gross inspiratory tidal volume 324 mL [305-345], minute ventilation 4.8 L/min [3.8-5.9], and peak inspiratory pressure 46 cmH2O [40-52]. Reversed airflow occurred frequently during asynchronous volume-controlled mechanical ventilation with the Oxylog 3000 in intubated out-of-hospital cardiac arrest patients receiving continuous manua…",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-11-26",
+   "authors": "Duchatelet C 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098503/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43098502",
+   "doi": "10.1016/j.resuscitation.2026.111413",
+   "pmcid": "",
+   "title": "Improvement in Peak Oxygen Consumption Following Cardiac Rehabilitation in Out-of-Hospital Cardiac Arrest (OHCA) Survivors: A Comparative Study with ST-elevation Myocardial Infarction (STEMI) Patients.",
+   "title_zh": "",
+   "abstract": "To investigate the impact of phase II cardiac rehabilitation (CR) on cardiopulmonary fitness in out-of-hospital cardiac arrest (OHCA) survivors and to compare outcomes with ST-elevation myocardial infarction (STEMI) patients categorized by Killip classification. This retrospective study was conducted at a tertiary medical center in Taiwan. We included 31 OHCA survivors whose cardiac events occurred between February 1, 2012, and June 30, 2023, and who completed phase II CR with symptom-limited cardiopulmonary exercise testing (CPET) performed before and after CR. For comparison, 78 patients with STEMI were included, comprising 54 with Killip class I-II and 24 with Killip class III-IV. All participants underwent phase II CR, which was scheduled for 36 sessions and consisted of aerobic and resistance training. The primary outcomes were changes in CPET parameters after CR, including peak workload, peak oxygen consumption (V̇O2peak), and percent-predicted V̇O2peak. Paired t tests were used to evaluate within-group changes, and repeated-measures ANOVA was employed to compare between-group differences. OHCA survivors exhibited significant improvements in V̇O2peak (+3.9 mL/kg/min, p < 0.001), peak workload, and percent-predicted V̇O2peak after CR, with a mean improvement of 24.8% in V̇O2peak. These gains were comparable to those seen in STEMI patients across Killip classes. Although OHCA survivors had lower pre-CR V̇O2peak, they demonstrated similar trainability. This study highlights that OHCA survivors can undergo CR and achieve meaningful improvements in cardiopulmonary fitness, comparable to patients with myocardial infarction. These findings support the implementation of structured CR programs in this high-risk population.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-11-26",
+   "authors": "Lee YH 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098502/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43097478",
+   "doi": "10.1093/ehjacc/zuag147",
+   "pmcid": "",
+   "title": "CPR outcomes in adults with Fontan physiology: Survival rates and advance care directives.",
+   "title_zh": "",
+   "abstract": "Outcomes from cardiopulmonary resuscitation (CPR) in patients with Fontan physiology are largely unstudied, contributing to a knowledge gap that makes advance care planning challenging. The goal of our study was to describe outcomes for adult patients with Fontan physiology who received CPR. We conducted a multicenter retrospective study of adult patients with Fontan physiology who had at least one outpatient visit to an adult congenital heart center between 2006 and 2021 and sustained resuscitation for in- or out-of-hospital cardiac arrest. Peri-procedural cardiac arrest cases were excluded. Of 46 patients across 10 centers, 22 (47.8%) had a lateral tunnel Fontan. The median age at cardiac arrest was 31 years (interquartile range: 26, 39). There were 27 (58.7%) in-hospital arrests. Return of spontaneous circulation was achieved in 54.3% (95% confidence interval 40.0-68.7%). Survival to hospital discharge occurred in 43.5% (29.2-57.8%), and 34.8% (21.0-48.6%) survived to 1 year after CPR. Less advanced New York Heart Association class and cardiac arrest due to ventricular tachycardia/fibrillation were associated with increased one-year survival (p=0.02 and 0.01, respectively). Only 32.6% of patients had documented advance care planning discussions. In our cohort of adults with Fontan physiology receiving CPR, over half regained spontaneous circulation; however, only 34.8% were alive 1-year post-arrest. Because fewer than one-third of patients had documented advance care planning prior to arrest, the study highlights the need for proactive counseling and individual goals-of-care discussions in patients with Fontan physiology.",
+   "abstract_zh": "",
+   "journal": "Eur Heart J Acute Cardiovasc Care",
+   "date": "2026-11-26",
+   "authors": "Misra A 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097478/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43094246",
+   "doi": "10.1002/ccd.71056",
+   "pmcid": "",
+   "title": "Percutaneous Coronary Intervention Versus Conservative Management in Spontaneous Coronary Artery Dissection With Acute Coronary Occlusion: A Propensity-Matched Analysis.",
+   "title_zh": "",
+   "abstract": "Spontaneous coronary artery dissection (SCAD) is predominantly managed conservatively, with percutaneous coronary intervention (PCI) reserved for selected high-risk presentations. The benefit of PCI in SCAD presenting with acute coronary occlusion (ACO), the most severe SCAD phenotype, remains unclear. This study aimed to determine the association between PCI at index angiography and clinical outcomes in patients with SCAD and ACO. Additional objectives were to assess whether PCI was associated with improved left ventricular ejection fraction (LVEF) and determine whether the effect of PCI on clinical outcomes varies by lesion location, time to angiography and indications for PCI. Patients with core-laboratory adjudicated SCAD and ACO (Thrombolysis In Myocardial Infarction 0-1 flow) were identified from the ANZ-SCAD registry, a multicentre Australian and New Zealand cohort. Patients undergoing PCI were propensity-matched to conservatively managed patients using ST-elevation myocardial infarction presentation, out-of-hospital cardiac arrest, and dissection location. The primary outcome was major adverse cardiovascular events (MACE); secondary outcomes included left ventricular ejection fraction (LVEF) and heterogeneity of treatment effect by lesion location, time to angiography, and number of indications for PCI. Of 846 patients with confirmed SCAD, 211 (25%) had ACO; 88 were successfully propensity matched (44 PCI, 44 conservative). Median symptom-to-angiography time was 8 (IQR 3-33) hours with 55.3% (42/76) within 12 h. Despite matching for baseline and angiographic characteristics, patients undergoing PCI had significantly more recognized indications for intervention (mean 2.68 vs. 1.02, p < 0.001) and shorter times to angiography (5.0 h vs. 13.3 h). PCI success (TIMI …",
+   "abstract_zh": "",
+   "journal": "Catheter Cardiovasc Interv",
+   "date": "2026-11-25",
+   "authors": "Makarious D 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43094246/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43079998",
+   "doi": "10.1017/s1049023x26109224",
+   "pmcid": "",
+   "title": "Quantifying Time Saved through Prehospital Extracorporeal Cardiopulmonary Resuscitation: A Simulation-Based Analysis in Real-World Cardiac Arrest Patients.",
+   "title_zh": "",
+   "abstract": "Extracorporeal cardiopulmonary resuscitation (eCPR) may improve outcomes in refractory out-of-hospital cardiac arrest (OHCA) when conventional resuscitation fails. However, in-hospital eCPR is frequently associated with prolonged low flow times due to on-scene assessment, intra-arrest extrication, and transport. Prehospital eCPR aims to reduce these delays, but its potential time advantage remains uncertain. This study evaluates the potential time savings of prehospital eCPR compared with an established in-hospital eCPR program. This prospective observational simulation study was conducted within a high-volume hospital-based eCPR program. Adult OHCA patients meeting pre-defined dispatch criteria were included in a simulated prehospital eCPR cohort and compared with patients undergoing in-hospital eCPR during the same study period. A dedicated eCPR research team was dispatched alongside standard Emergency Medical Services (EMS). For eligible patients, on-scene eCPR decision making and cannulation preparation were simulated, and pre-defined time points were recorded. The primary endpoint was time from emergency call to decision to start sterile field preparation. The secondary endpoint was time to estimated or actual extracorporeal membrane oxygenation (ECMO) flow, presuming 20 minutes of cannulation duration in the simulation group. Twenty-three patients were included in the simulated prehospital group and 25 in the in-hospital group with comparable baseline characteristics. Time from emergency call to decision was significantly shorter in the simulation group (18 [SD = 5] minutes versus 49 [SD = 9] minutes; P <.001). Time to presumed or actual ECMO flow was also reduced (38 [SD = 5] minutes versus 61 [SD = 9] minutes; P <.001), corresponding to time savings of 31 (95% C…",
+   "abstract_zh": "",
+   "journal": "Prehosp Disaster Med",
+   "date": "2026-11-25",
+   "authors": "Magnet I 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc",
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5E2D4CF2B5ACA289DBE21DD5E546ACE/S1049023X26109224a.pdf/div-class-title-quantifying-time-saved-through-prehospital-extracorporeal-cardiopulmonary-resuscitation-a-simulation-based-analysis-in-real-world-cardiac-arrest-patients-div.pdf",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079998/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43099305",
+   "doi": "10.1186/s12245-026-01420-w",
+   "pmcid": "PMC13810808",
+   "title": "Out of hospital cardiac arrest following low voltage electrical injury with complete neurological recovery.",
+   "title_zh": "",
+   "abstract": "<h4>Background</h4>Low voltage electrical injuries are generally associated with minimal or no external burns but may cause severe injury, fatal cardiac arrhythmias and respiratory arrest depending on length of exposure, size of individual, environmental humidity and the cross-sectional area in contact with electrical source. Complete neurological recovery after prolonged resuscitation is uncommon.<h4>Case presentation</h4>We report a case of 22 years old male who sustained low voltage electrical injury culminating in out of hospital cardiac arrest. He brought to the emergency department within 10 min after the incident. With initial rhythm of asystole. High quality cardiopulmonary resuscitation started immediately according to advanced cardiac life support guideline; the rhythm converted from asystole to ventricular fibrillation after third cycle of resuscitation requiring three defibrillation attempts. Return of spontaneous circulation was achieved at the end of eighth cycle of resuscitation. Subsequently the patient admitted to intensive care unit and post cardiac arrest care were continued which includes mechanical ventilatory support, hemodynamic support, seizure management, fever prevention. The patient showed progressive neurological improvement and discharged home after three days of stay in intensive care unit with complete neurological recovery.<h4>Conclusion</h4>This case shows the critical importance of immediate transport to the hospital, early high-quality CPR and comprehensive post cardiac arrest care for patient survival.",
+   "abstract_zh": "",
+   "journal": "Int J Emerg Med",
+   "date": "2026-11-25",
+   "authors": "Abebe ZA 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "europepmc",
+    "pubmed"
+   ],
+   "oa_pdf": "https://europepmc.org/articles/PMC13810808",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099305/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43084081",
+   "doi": "10.1111/j.0016-7363.2006.00682.x",
+   "pmcid": "",
+   "title": "Localised geographic and socioeconomic inequalities in prehospital trauma care access for road traffic collisions in England: a spatial autocorrelation analysis.",
+   "title_zh": "",
+   "abstract": "We examined national and local associations between socioeconomic deprivation and modelled access to major-trauma resources in England. All 33,755 English Lower-layer Super Output Areas (LSOAs) were analysed. Drive-times to the nearest adult Major Trauma Centre (MTC) and from the nearest listed Helicopter Emergency Medical Service (HEMS) base were computed; flight-time from the nearest HEMS base was estimated. Police-reported killed-or-seriously-injured (KSI) collision rates (2022-2024) and Index of Multiple Deprivation (IMD) decile were assessed using global and local spatial autocorrelation. KSI collisions involved at least one killed or seriously injured casualty. Population-based KSI collision rates were spatially clustered (Global Moran's I = 0.207, p = 0.001), while national associations between deprivation and access were weak (bivariate Moran's I = 0.117, 0.023 and - 0.016 for MTC drive-time, HEMS-base road time and flight-time). National median times were 16.4, 20.9 and 4.9 min, respectively. Local analysis identified 1,101 LSOAs (3.4% of 32,747 with valid IMD data) simultaneously more deprived and access-poor across all three measures. Their median own-area times were 56.8, 42.2 and 10.4 min. This subgroup had a higher population-based KSI collision rate than the remainder of the valid-IMD sample (Welch's t = 8.1, p < 0.001), persisting in a rural-only analysis. England showed no national deprivation gradient in access to major-trauma resources. Local analysis identified areas where greater deprivation, slower modelled access and higher KSI collision rates coincided, providing candidates for investigation and service planning.",
+   "abstract_zh": "",
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-25",
+   "authors": "Hartley-Hawkins L 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43084081/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43080011",
+   "doi": "10.1177/08850666261495928",
+   "pmcid": "",
+   "title": "Association Between Hospital Performance and Care Delivery for out-of-Hospital Cardiac Arrest.",
+   "title_zh": "",
+   "abstract": "IntroductionOut-of-hospital cardiac arrest (OHCA) is a leading cause of death worldwide, with substantial variation in survival between hospitals. Differences in post-arrest hospital care may explain this variation. We used a US national claims database to evaluate the association between increasing hospital performance and provision of care interventions.MethodsWe retrospectively studied the 2020-2022 National Emergency Department Sample database. OHCAs were defined by emergency department visits with: (1) an ICD-10 cardiac arrest diagnosis; or, (2) procedure codes for cardiopulmonary resuscitation. We included adult (age >18) patients with an associated hospitalization, excluding ED visits with a disposition of death. The main outcome was provision of hospital care interventions. Hospital performance quartiles were primarily defined by each hospital's proportion of OHCA patients surviving to hospital discharge. Using ordinal logistic regression, we evaluated the association between increasing hospital performance quartile and care intervention, accounting for patient demographics and year of cardiac arrest.ResultsAmong 192,207 patients treated at 1565 hospitals, survival to discharge was higher at top-quartile hospitals than bottom-quartile hospitals (46.0% vs 24.4%). Interventional cardiac procedures were associated with increasing hospital performance (left heart catheterization-aOR 2.0[1.8-2.1]; percutaneous coronary intervention-aOR 1.9[1.8-2.0]; ventricular assist device-aOR 1.8[1.7-2.0]; automatic implantable cardioverter defibrillator-aOR 2.2[2.1-2.4]; extracorporeal membrane oxygenation-aOR 3.3[2.4-4.5]; coronary artery bypass graft-aOR 2.4[2.1-2.7]). Arterial line placement (aOR 1.2[1.04-1.4]) and therapeutic hypothermia (aOR 1.5[1.1-2.3]) were also associate…",
+   "abstract_zh": "",
+   "journal": "J Intensive Care Med",
+   "date": "2026-11-24",
+   "authors": "Huebinger R 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43080011/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43079510",
+   "doi": "10.1016/j.resuscitation.2025.110654",
+   "pmcid": "PMC11937949",
+   "title": "Reconsidering futility after out-of-hospital cardiac arrest due to aneurysmal subarachnoid hemorrhage.",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "Crit Care",
+   "date": "2026-11-24",
+   "authors": "Legros V 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11937949/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079510/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43078205",
+   "doi": "10.1016/j.jjcc.2026.11.007",
+   "pmcid": "",
+   "title": "Culprit lesion is associated with cardiac but not all-cause mortality in OHCA-complicated acute myocardial infarction.",
+   "title_zh": "",
+   "abstract": "Previous studies have reported conflicting results regarding the association between culprit lesion and mortality in patients with acute myocardial infarction (AMI) complicated by out-of-hospital cardiac arrest (OHCA). Since the prognostic impact of culprit lesion location differs according to the cause of death, cause-specific analyses are essential. We retrospectively evaluated 249 patients with type 1 AMI complicated by OHCA receiving percutaneous coronary intervention. Patients were classified according to culprit lesion location as left main trunk (LMT) / proximal left anterior descending artery (LAD) or other sites. The primary outcomes were 90-day all-cause, cardiac, and non-cardiac mortality. The multivariable Cox proportional hazards model was applied for all-cause mortality. Competing risk analyses using multivariable cause-specific hazard models were performed for cardiac and non-cardiac mortality. Patients with LMT / proximal LAD culprit lesions more frequently presented with ST-elevation myocardial infarction and exhibited features of larger infarction, lower left ventricular ejection fraction, and more frequent use of mechanical circulatory support. All-cause mortality was comparable according to the culprit lesion [adjusted hazard ratio (HR) 1.41, 95% confidence interval (CI) 0.93-2.14]. The LMT / proximal LAD culprit lesions were independently associated with increased cardiac mortality (adjusted HR 1.66, 95% CI 1.04-2.64), whereas non-cardiac mortality was similar between the two groups (adjusted HR 0.74, 95% CI 0.31-1.81). Among AMI patients complicated by OHCA, culprit lesion was not associated with non-cardiac and all-cause mortality, although the LMT / proximal LAD culprit lesions were associated with increased cardiac mortality.",
+   "abstract_zh": "",
+   "journal": "J Cardiol",
+   "date": "2026-11-24",
+   "authors": "Takeuchi T 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078205/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43104739",
+   "doi": "10.1142/s2424835526300094",
+   "pmcid": "",
+   "title": "Prehospital Telemedicine for Hand Trauma Triage: A Narrative Review and the Nagoya Experience.",
+   "title_zh": "",
+   "abstract": "Hand trauma requiring reconstructive surgery - including digital amputation, degloving injury and ring-avulsion amputation - represents a time-critical emergency in which prehospital triage decisions directly affect long-term hand function. Despite the high prevalence of hand injuries in emergency settings, specialist expertise remains concentrated at tertiary referral centres, and non-specialist personnel face inherent limitations in assessing injury severity without visual information. Telemedicine offers a practical means of bridging this gap through two principal modalities: still-image (photograph-based) transmission and real-time video consultation. This review synthesises the available evidence across both modalities with particular emphasis on prehospital and emergency medical services (EMS) contexts and additionally reports our recent experience implementing real-time video live streaming in Nagoya, Japan, illustrated through two representative cases. The literature suggests that photographic triage achieves useful agreement with face-to-face assessment, that telemedicine consultation can reduce transfers and that neither still-image nor video consultation has proven definitively superior for many hand trauma scenarios. In our recent prehospital telemedicine series, median time to transport destination decision was 22 minutes for video consultation and 29 minutes for still-image consultation (p = 0.169). Feedback from EMS personnel and hand surgeons suggested that real-time video enabled interactive specialist-directed assessment, whereas still images provided better image stability and documentation quality. A major barrier to system implementation was after-hours specialist availability. Future directions include AI-assisted triage support, hybrid information…",
+   "abstract_zh": "",
+   "journal": "J Hand Surg Asian Pac Vol",
+   "date": "2026-11-24",
+   "authors": "Tokutake K 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc",
+    "semanticscholar"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104739/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43076807",
+   "doi": "10.1016/j.annemergmed.2026.09.026",
+   "pmcid": "",
+   "title": "Higher Quality Temperature Control Is Associated With Improved Outcomes Following Out-of-Hospital Cardiac Arrest: A Multicenter Validation Study.",
+   "title_zh": "",
+   "abstract": "Hypothermic temperature control has not consistently demonstrated a neuroprotective effect, resulting in heterogeneity of use in clinical practice. We evaluated temperature control quality across 4 institutions and its association with clinical outcomes. Retrospective analysis of institutional registry data collected between 2021 and 2024 in survivors of out-of-hospital cardiac arrest (OHCA) with Glasgow Coma Scale Motor score less than 6 from 4 academic centers with established cardiac arrest programs. Eligible patients included those 18 years of age or older, treated with hypothermic temperature control (33-36°C) using a feedback-controlled device, and admitted to an intensive care unit (ICU). A temperature control quality score (0-6) was assigned for each patient. The primary outcome was survival to hospital discharge. The secondary outcome was good neurologic outcome at hospital discharge, defined as a Cerebral Performance Category (CPC) score of 1-2. Univariable and multivariable logistic regressions quantified the relationship between quality of temperature control, as an ordinal variable, and outcomes. Among 356 included patients, most were male (N=224, 62.9%) with mean (standard deviation [SD]) age 58.1 (15.2) years. Most suffered a nonshockable arrest (N=262, 73.6%) and did not receive layperson CPR (N=225, 63.2%). Median [IQR] Pittsburgh Cardiac Arrest Category score was 4 [3,4], mean (SD) lactate 9.1 (4.1) mmol/L, and pH 7.09 (0.17). Median [IQR] preinduction time was 2.3 [1.5 to 3.5] hours and 150 (42.1%) were treated with early neuromuscular blockade. Adjusting for confounders in the multivariable model, an increase of one-point in the temperature control quality score was associated with improved survival at hospital discharge (odds ratio [OR] 1.32; 95% co…",
+   "abstract_zh": "",
+   "journal": "Ann Emerg Med",
+   "date": "2026-11-23",
+   "authors": "Beekman R 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43076807/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43072274",
+   "doi": "10.1016/j.ienj.2026.101935",
+   "pmcid": "",
+   "title": "Early defibrillation in out-of-hospital cardiac arrest: A systematic synthesis of the time-dependent decline of shockable rhythms.",
+   "title_zh": "",
+   "abstract": "This systematic review aimed to synthesize evidence on how shockable rhythms decline over time in adult out-of-hospital cardiac arrest (OHCA) and to examine how defibrillation timing relates to rhythm deterioration and clinical outcomes. A systematic review was conducted in accordance with PRISMA guidelines. Electronic databases were searched for studies reporting initial rhythm distribution and time-to-defibrillation or untreated arrest duration in adult OHCA. Observational cohorts, registry-based studies, physiological waveform analyses, and randomized trials were included. Data were extracted on rhythm prevalence, time-related measures, defibrillation success, and clinical outcomes. Risk of bias was assessed using RoB 2 and ROBINS-I tools. Thirty-eight studies published between 1990 and 2025 were included, encompassing more than 262,700 OHCA cases. Among unselected cohorts, the median prevalence of initial shockable rhythms was 33.5% (IQR 22.6-42.8%). Across study designs, increasing time-to-defibrillation was consistently associated with decreasing shockable rhythm prevalence and progressive transition to non-shockable rhythms. Physiological and AED waveform analyses demonstrated progressive deterioration of ventricular fibrillation with increasing untreated duration. Early defibrillation was associated with higher defibrillation success, increased return of spontaneous circulation, and improved survival outcomes. Shockable rhythms decline progressively with increasing untreated arrest duration, reflecting time-dependent electrical deterioration from ventricular fibrillation or pulseless ventricular tachycardia to non-shockable rhythms. These findings support the concept of a limited early shockable window in cardiac arrest and reinforce the critical importance of m…",
+   "abstract_zh": "",
+   "journal": "Int Emerg Nurs",
+   "date": "2026-11-23",
+   "authors": "Cianciulli A 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43072274/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
+   "pmid": "43071707",
+   "doi": "10.33024/jkpm.v6i11.11939",
+   "pmcid": "PMC9322983",
+   "title": "Comparing the Effects of high-quality simulation-based education and video-based education on knowledge, skills, and self-confidence in learning the out-of-hospital chain of survival among adolescent students.",
+   "title_zh": "",
+   "abstract": "Out-of-hospital cardiac arrest is a major public health concern, accounting for a significant number of deaths worldwide. Cardiopulmonary resuscitation (CPR) training is recommended for the general population, particularly adolescent students, who represent a substantial segment of society. Effective CPR training may improve bystander response and contribute to better resuscitation outcomes. However, determining the most effective educational approach remains a challenge. This study compared the effects of high-quality simulation-based education (HQSBE) and video-based education (VBE) on the knowledge, performance, and self-confidence of adolescent students regarding the out-of-hospital chain of survival. This randomized pretest-posttest controlled study was conducted among120 male second-grade secondary school students selected through multistage random sampling. Participants were randomly assigned to two groups: the VBE group, which received a 45-minute CPR training video followed by discussion, and the HQSBE group, which received a 45-minute high-quality simulation-based training on the out-of-hospital chain of survival. Knowledge and self-confidence were assessed before, immediately after, and one month after training, while CPR skills were assessed immediately and one month after training. Data were analyzed using repeated-measures analysis of variance, independent- and paired-samples t-tests, Bonferroni-adjusted pairwise comparisons, and using SPSS version 22. A total of 111 students were included in the final analysis.Both groups showed significant changes in CPR knowledge and self-confidence over time (p < 0.001). The HQSBE group achieved significantly higher knowledge, CPR skill, and self-confidence scores than the VBE group immediately after training and at on…",
+   "abstract_zh": "",
+   "journal": "PLoS One",
+   "date": "2026-11-23",
+   "authors": "Zamani M 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322983/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071707/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
    "pmid": "43064335",
    "doi": "10.1016/j.resuscitation.2026.111409",
    "pmcid": "",
@@ -119,7 +603,7 @@
   {
    "pmid": "43065107",
    "doi": "10.1186/s13054-026-06459-y",
-   "pmcid": "",
+   "pmcid": "PMC4056623",
    "title": "Early serum uric acid decline and 30-day survival after out-of-hospital cardiac arrest.",
    "title_zh": "",
    "abstract": "",
@@ -131,12 +615,35 @@
     "OHCA"
    ],
    "sources": [
-    "europepmc"
+    "europepmc",
+    "pubmed"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4056623/",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43065107/",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "43100382",
+   "doi": "10.64898/2026.11.18.767743",
+   "pmcid": "PMC13803307",
+   "title": "Noninvasive Cardiac Arrest Recognition Using Wearable Sensors in a Porcine Model of Ventricular Fibrillation.",
+   "title_zh": "",
+   "abstract": "Wearable detection of out-of-hospital cardiac arrest (OHCA) could improve survival, given the prognostic importance of time to resuscitation and that 50% to 75% of events are unwitnessed. Existing systems may be limited by their form factor and by specificity achieved at the cost of sensitivity. We investigated whether the raw photoplethysmography (PPG) signal from low-cost wearable sensors contains a distinct signature of circulatory arrest. Ventricular fibrillation (VF) was electrically induced in 9 invasively monitored pigs while raw PPG was recorded with a wearable-class sensor. PPG dynamics after VF onset were related to aortic and right atrial pressures. A heuristic detection algorithm was evaluated for sensitivity and latency by leave-one-out cross-validation in the porcine data and for false positives in 57,857 hours of free-living PPG from 115 human participants. After VF onset, the raw PPG showed a reproducible exponential decay (time constant 10.53 s; coefficient of variation 8.9% to 17.0% over the first 10 s) that tracked rising right atrial pressure (r = 0.90), reflecting arterial-to-venous blood redistribution. The algorithm detected VF in 8 of 9 animals (sensitivity 0.889; 95% CI, 0.518-0.997) with a median latency of 57.2 s. In the human cohort, it produced 2.73 false positives per user-year (95% CI, 1.62-4.31), comparable to current systems. Raw wearable PPG encodes circulatory collapse during VF, as supported by invasive hemodynamic measurements. While preliminary, these results suggest the potential for wearable-based OHCA detection with improved sensitivity, reduced latency, and comparable specificity.",
+   "abstract_zh": "",
+   "journal": "bioRxiv",
+   "date": "2026-11-20",
+   "authors": "Englhardt Z 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13803307/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43100382/",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "43056335",
@@ -181,7 +688,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10903127.2026.2660751?needAccess=true",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43055685/",
    "translation": "",
    "added": "2026-11-23"
@@ -209,6 +716,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43064337/",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1186/s12873-026-01831-1",
+   "pmcid": "",
+   "title": "Challenges in managing do-not-attempt-resuscitation cases in prehospital settings: a qualitative study of emergency medical technicians in Japan",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "BMC Emergency Medicine",
+   "date": "2026-11-19",
+   "authors": "Ayaka Sakamoto 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://doi.org/10.1186/s12873-026-01831-1",
+   "url": "https://doi.org/10.1186/s12873-026-01831-1",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "43064650",
@@ -251,7 +780,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.2139/ssrn.6548792",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43051980/",
    "translation": "",
    "added": "2026-11-23"
@@ -297,7 +826,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.resuscitationjournal.com/article/S0300-9572(26)02449-4/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044727/",
    "translation": "",
    "added": "2026-11-23"
@@ -320,7 +849,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.2139/ssrn.6836587",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044726/",
    "translation": "",
    "added": "2026-11-23"
@@ -343,7 +872,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.2139/ssrn.7404609",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044725/",
    "translation": "",
    "added": "2026-11-23"
@@ -366,7 +895,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.resuscitationjournal.com/article/S0300-9572(26)02448-2/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044724/",
    "translation": "",
    "added": "2026-11-23"
@@ -389,7 +918,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.2139/ssrn.7412639",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044722/",
    "translation": "",
    "added": "2026-11-23"
@@ -410,9 +939,10 @@
    ],
    "sources": [
     "pubmed",
-    "europepmc"
+    "europepmc",
+    "semanticscholar"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10903127.2026.2762131?needAccess=true",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43044057/",
    "translation": "",
    "added": "2026-11-23"
@@ -458,7 +988,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.resuscitationjournal.com/article/S0300-9572(26)02442-1/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43039097/",
    "translation": "",
    "added": "2026-11-23"
@@ -481,7 +1011,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.resuscitationjournal.com/article/S0300-9572(26)02443-3/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43039094/",
    "translation": "",
    "added": "2026-11-23"
@@ -710,7 +1240,8 @@
     "OHCA"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "europepmc"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43014632/",
@@ -858,6 +1389,28 @@
    "added": "2026-11-16"
   },
   {
+   "pmid": "31194333",
+   "doi": "",
+   "pmcid": "",
+   "title": "Good Samaritan Laws",
+   "title_zh": "",
+   "abstract": "Medical emergencies often occur outside of clinical settings. In 2025, there were over 270,000 estimated out-of-hospital cardiac arrests in the United States. An estimated 38% of these arrests were witnessed by a bystander. Bystander cardiopulmonary resuscitation (CPR) is strongly associated with return of spontaneous circulation before hospital arrival and higher survival.[CARES. 2025 Annual Report - Presenting Actionable Data] Further, bystander first aid and basic life support have been associated with improved survival likelihood in trauma patients. Recognizing the societal benefit of bystander intervention in out-of-hospital emergencies, Good Samaritan legislation was passed to protect interveners from potential liability related to their assistance.",
+   "abstract_zh": "",
+   "journal": "",
+   "date": "2026-11-09",
+   "authors": "Anderson I 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31194333/",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
    "pmid": "43001758",
    "doi": "10.1056/nejmoa2612757",
    "pmcid": "",
@@ -942,7 +1495,8 @@
    ],
    "sources": [
     "pubmed",
-    "europepmc"
+    "europepmc",
+    "semanticscholar"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43001740/",
@@ -1102,7 +1656,8 @@
    ],
    "sources": [
     "pubmed",
-    "europepmc"
+    "europepmc",
+    "semanticscholar"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42976244/",
@@ -1280,7 +1835,8 @@
    "authors": "Yasser Alhothali 等",
    "tags": [
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -1312,6 +1868,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43056114/",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1161/circ.154.suppl_1.p1051",
+   "pmcid": "",
+   "title": "Abstract P1051: Barriers to Emergency Medical Services Led Community Cardiopulmonary Resuscitation Education in Allegheny County",
+   "title_zh": "",
+   "abstract": "Background: Community cardiopulmonary resuscitation (CPR) education is an important strategy for improving bystander response to out-of-hospital cardiac arrest. Emergency medical services (EMS) agencies are well positioned to provide CPR training, but broader economic and operational pressures may limit their ability to sustain community education programs. Research Question: How do agency-level operational capacity, resource availability, and community engagement factors affect the delivery of EMS-led community CPR education and outreach in Allegheny County? Methods: A cross-sectional survey was conducted among EMS agencies identified from the Allegheny County EMS agency listing. Agencies were contacted using a standardized phone script, and responses were entered into a structured survey form. Respondents reported agency funding model, CPR training availability, training frequency, estimated annual CPR trainees and events, community outreach activities, and barriers to CPR education. Free-text responses were coded into standardized categories. Descriptive statistics were calculated using completed agency responses. Results: Of 32 identified agencies, 25 had usable completed responses, yielding a preliminary response rate of 78.1pct. All responding agencies reported providing community CPR training;however, delivery was most often request-based rather than routine. Nineteen agencies (76.0pct) offered CPR training occasionally or by request, while 6 agencies (24.0pct) offered regularly scheduled classes. Among agencies with usable numeric estimates, annual CPR training volume ranged from 25 to 1,000 people trained per year, with a median of 125 and mean of 232.8 trainees per agency. Reported CPR-related events ranged from 0 to 10 per year. The most frequently reported b…",
+   "abstract_zh": "",
+   "journal": "Circulation",
+   "date": "2026-11-02",
+   "authors": "V. Karthic 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "",
+   "url": "https://doi.org/10.1161/circ.154.suppl_1.p1051",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42901186",
@@ -1395,7 +1973,8 @@
    "authors": "Raymond Nsubuga 等",
    "tags": [
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -1426,6 +2005,28 @@
    "url": "https://doi.org/10.1016/j.afjem.2026.101226",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "43106743",
+   "doi": "",
+   "pmcid": "",
+   "title": "Regional Variations in Sudden Cardiac Arrest in Nigeria: Findings from a National Multi-center Study.",
+   "title_zh": "",
+   "abstract": "Regional differences exist in the incidence and outcomes of in-hospital cardiac arrest (IHCA) and out-of-hospital cardiac arrest (OHCA), particularly in resource-limited settings with projections of worse outcomes. This study evaluates regional variations in IHCA and OHCA in Nigeria. A prospective, multi-centre descriptive cross-sectional study was conducted between October 2020-July 2022 at tertiary and secondary healthcare facilities in Nigeria's six geopolitical zones. The study collated demographic characteristics, clinical variables, arrest location, resuscitation details, and outcomes using a standardized case report form from 3909 adult patients (≥18 years) who experienced sudden cardiac arrest (SCA). Overall, OHCA comprised 89.9% of events versus 10.1% IHCA (χ² = 178.7, p = 0.0001). Zone-specific IHCA: OHCA proportions were South East 1.3%/98.7%, North East 12.0%/88.0%, North West 9.9%/90.1%, North Central 6.4%/93.6%, South West 20.2%/79.8%, and South South 14.2%/85.8%. During IHCA, clinicians attempted resuscitation in 83.1% to 99.4% of cases across zones (χ² = 217.3, p = 0.0001), whereas OHCA attempts ranged from 2.7% to 54.5% (χ² = 64.77, p = 0.0001). Among IHCA, presumed cardiac events accounted for 26.7% to 92.6% of arrests by zone; trauma peaked at 24.4% (North East), respiratory causes at 22.0% (North Central), and other non-cardiac events at 31.2% (South West). In OHCA, an underlying medical condition was identified in 32.0% to 53.9% of cases, with 46.1% to 75.9% having no known preexisting condition. Return of Spontaneous Circulation, ROSC occurred in 3.5% of OHCA (14/396) versus 0.9% of IHCA (32/3 513) (χ² = 21.07, p = 0.00001), yielding an overall ROSC rate of 1.2%. Nigeria exhibits a marked predominance of OHCA with significant inter-zonal disparitie…",
+   "abstract_zh": "",
+   "journal": "West Afr J Med",
+   "date": "2026-11-01",
+   "authors": "Kolawole IK 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106743/",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42987442",
@@ -1970,7 +2571,8 @@
     "氣道",
     "EMS教育",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -2477,7 +3079,8 @@
     "氣道",
     "EMS教育",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -2569,7 +3172,8 @@
     "OHCA"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "semanticscholar"
    ],
    "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9726448/",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43034690/",
@@ -3053,7 +3657,8 @@
     "氣道",
     "EMS教育",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -3181,7 +3786,7 @@
   {
    "pmid": "42853170",
    "doi": "10.1016/j.jaccas.2026.110634",
-   "pmcid": "",
+   "pmcid": "PMC4619453",
    "title": "Ventricular Fibrillation in PRKAG2 Cardiomyopathy: A Genetic Arrhythmia Substrate Beyond Wolff-Parkinson-White.",
    "title_zh": "",
    "abstract": "PRKAG2 syndrome is a rare autosomal dominant glycogen storage cardiomyopathy characterized by left ventricular hypertrophy, ventricular pre-excitation, and progressive conduction system disease. We report the case of a 25-year-old woman with genetically confirmed PRKAG2 syndrome who presented with an out-of-hospital cardiac arrest. Echocardiography revealed preserved left ventricular systolic function with mild concentric hypertrophy and marked apical thickening. Cardiac magnetic resonance imaging showed anterolateral trabecular hypertrophy without evidence of myocardial fibrosis. Electrophysiological study excluded Wolff-Parkinson-White syndrome and instead identified a fasciculoventricular accessory pathway. Given the occurrence of ventricular fibrillation and the associated arrhythmic risk, a transvenous implantable cardioverter-defibrillator was implanted for secondary prevention. This case illustrates the atypical presentation of arrhythmias that deviate from classical patterns, such as those seen in Wolff-Parkinson-White syndrome. Individualized risk assessment, close electrophysiological monitoring, and consideration of early implantable cardioverter-defibrillator implantation are important in PRKAG2-related cardiomyopathy.",
@@ -4210,7 +4815,8 @@
    "date": "2026-10-01",
    "authors": "Dr. Rock P Cordero 等",
    "tags": [
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -4219,6 +4825,28 @@
    "url": "https://doi.org/10.21833/ijaas.2026.10.005",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1093/eurheartj/ehag785.855",
+   "pmcid": "",
+   "title": "18-year trends in outcome and resuscitation process of out-of-hospital cardiac arrest by time of day",
+   "title_zh": "",
+   "abstract": "Out-of-hospital cardiac arrest (OHCA) remains a major public health challenge, with nighttime and off-hours consistently associated with worse outcomes. However, whether these temporal disparities have improved over time remains unclear. This nationwide, population-based cohort study used data from the All-Japan Utstein Registry (2005–2022). Patients with witnessed cardiac arrest of presumed cardiac origin who received cardiopulmonary resuscitation (CPR) from emergency medical services were included. The exposure of interest was the time of cardiac arrest onset (categorized into 3- and 1-hour intervals) and calendar year. The primary outcome was 30-day survival with good neurological status (Cerebral Performance Category scores 1 or 2). Secondary outcomes included overall 30-day survival, prehospital resuscitation behaviors including bystander-initiated CPR, and time-related outcomes (e.g., intervals from collapse to hospital arrival). Temporal trends were evaluated using crude and age-adjusted logistic regression models. Of 403,873 patients (median age, 78.0 years; 61.4% male), time-of-day disparities in good neurological outcomes persisted in 2019–2022, with the age-adjusted proportion highest during daytime (11:00–12:00, 8.2%; 95% CI, 7.4%–8.9%) and lowest during nighttime (1:00–2:00, 3.3%; 2.6%–4.0%) (Figure 1). The age-adjusted proportion of good neurological outcome improved across all time categories (e.g., from 1.4%–2.9% in 2005 to 2.3%–5.9% in 2022; all P for trends < 0.001). However, segmented regression identified an inflection point in 2016 (Davies test, P < 0.001), after which improvement plateaued (Figure 2). The age-adjusted proportion of bystander CPR increased from 34.3%–41.1% in 2005 to 51.5%–60.9% in 2022 across all time categories, while the age-adju…",
+   "abstract_zh": "",
+   "journal": "European Heart Journal",
+   "date": "2026-10-01",
+   "authors": "T. Suzuki 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://academic.oup.com/eurheartj/article-pdf/47/Supplement_1/ehag785.855/72478903/ehag785.855.pdf",
+   "url": "https://doi.org/10.1093/eurheartj/ehag785.855",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42814427",
@@ -4258,7 +4886,8 @@
     "氣道",
     "外傷",
     "EMS教育",
-    "骨盆固定"
+    "骨盆固定",
+    "OHCA"
    ],
    "sources": [
     "europepmc",
@@ -4284,7 +4913,8 @@
     "外傷",
     "EMS教育",
     "骨盆固定",
-    "氣道"
+    "氣道",
+    "OHCA"
    ],
    "sources": [
     "pubmed",
@@ -4402,7 +5032,8 @@
     "外傷",
     "EMS教育",
     "骨盆固定",
-    "氣道"
+    "氣道",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -4544,7 +5175,8 @@
     "外傷",
     "EMS教育",
     "骨盆固定",
-    "氣道"
+    "氣道",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -4706,7 +5338,8 @@
    ],
    "sources": [
     "pubmed",
-    "europepmc"
+    "europepmc",
+    "semanticscholar"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42790860/",
@@ -5029,7 +5662,8 @@
     "EMS教育",
     "骨盆固定",
     "氣道",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -5233,7 +5867,8 @@
     "氣道",
     "EMS教育",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -5885,7 +6520,8 @@
     "氣道",
     "外傷",
     "EMS教育",
-    "骨盆固定"
+    "骨盆固定",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -6462,7 +7098,8 @@
    ],
    "sources": [
     "pubmed",
-    "europepmc"
+    "europepmc",
+    "semanticscholar"
    ],
    "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3361478/",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42717312/",
@@ -6896,6 +7533,28 @@
    "url": "https://doi.org/10.53365/nrfhh.1258",
    "translation": "",
    "added": "2026-10-05"
+  },
+  {
+   "pmid": "43099359",
+   "doi": "10.1186/s12873-026-01762-x",
+   "pmcid": "",
+   "title": "Development and validation of a nursing-oriented triage decision tool for prehospital trauma patients in China: a retrospective cohort study",
+   "title_zh": "",
+   "abstract": "In China, prehospital emergency medical services (EMS) frequently employ nurses as frontline triage personnel, a practice that differs from EMS systems in many Western countries where paramedics typically fulfill this role. However, existing triage tools such as ATLS and CRAMS were not specifically designed for nursing-assessable variables in the Chinese prehospital context. This study aimed to develop and internally validate a nursing-oriented triage tool for prehospital trauma patients in a Chinese metropolitan setting. This retrospective cohort study was conducted at 12 EMS stations affiliated with three tertiary hospitals in Sichuan Province, China (January 2020–December 2022). The study followed STROBE and TRIPOD-AI reporting guidelines. A total of 2,864 patients were randomly split into development (n = 1,909, 66.7%) and validation (n = 955, 33.3%) sets using stratified random sampling. Variable selection employed LASSO (Least Absolute Shrinkage and Selection Operator) penalized regression. A Trauma Triage Nursing Score (TTNS) and a decision tree (rpart) were developed. The primary outcome was defined as 24-hour mortality, Injury Severity Score (ISS) ≥ 16, or need for emergent surgery — all surrogates measurable within the first 24 h of hospital arrival to avoid incorporation bias from post-arrival data. Internal validation assessed discrimination (AUROC, AUCPR), calibration (Brier score, calibration plot), and clinical utility. Head-to-head comparisons with ATLS and CRAMS were performed on the same validation dataset. The TTNS included five variables: GCS score (0–4 points), SBP < 90 mmHg (3 points), active hemorrhage (3 points), fatal trauma type (2 points), and age ≥ 65 years (1 point), with a total score range of 0–13. In the validation set, the TTNS demonstra…",
+   "abstract_zh": "",
+   "journal": "BMC Emergency Medicine",
+   "date": "2026-09-05",
+   "authors": "Yi Chen 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://doi.org/10.1186/s12873-026-01762-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099359/",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42697466",
@@ -7419,7 +8078,8 @@
     "氣道",
     "EMS教育",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -7443,7 +8103,8 @@
    "tags": [
     "止血帶",
     "氣道",
-    "骨盆固定"
+    "骨盆固定",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -7467,7 +8128,8 @@
    "tags": [
     "止血帶",
     "氣道",
-    "骨盆固定"
+    "骨盆固定",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -7610,6 +8272,28 @@
    "url": "https://doi.org/10.1109/icecst70429.2026.11781296",
    "translation": "",
    "added": "2026-11-23"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/s0300-9572(26)00925-1",
+   "pmcid": "",
+   "title": "Essential Elements for Effective Prehospital Resuscitation in Low-Resource Emergency Medical Service Systems: A Delphi Study",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-09-01",
+   "authors": "J. Kjær 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "",
+   "url": "https://doi.org/10.1016/s0300-9572(26)00925-1",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42674240",
@@ -11021,7 +11705,8 @@
    "tags": [
     "骨盆固定",
     "EMS教育",
-    "氣道"
+    "氣道",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -11539,7 +12224,7 @@
    "added": "2026-08-16"
   },
   {
-   "pmid": "",
+   "pmid": "42934518",
    "doi": "10.1186/s12873-026-01692-8",
    "pmcid": "",
    "title": "Transport mechanical ventilation during cardiopulmonary resuscitation in out-of-hospital cardiac arrest: an exploratory prehospital pilot study",
@@ -12887,6 +13572,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42513534/",
    "translation": "",
    "added": "2026-08-02"
+  },
+  {
+   "pmid": "43080640",
+   "doi": "10.3390/ijerph15081771",
+   "pmcid": "PMC6122066",
+   "title": "Interactions between Ambient Ozone and Heat on Out-of-Hospital Cardiac Arrest: A Nationwide Study in Japan.",
+   "title_zh": "",
+   "abstract": "Out-of-hospital cardiac arrest (OHCA) is a major cause of cardiovascular mortality. Both ground-level ozone (O3) and high ambient temperature have been associated with cardiovascular risk, yet their combined effects on OHCA remain unclear. We examined the joint effects of daily O3 concentrations and temperature on OHCA risk in Japan from 2012 to 2019. OHCA data were obtained from the All-Japan Utstein Registry and temperature data from the Japan Meteorological Agency. Daily maximum 8 h O3 concentrations were estimated using the Community Multiscale Air Quality (CMAQ) model and population weighted. Prefecture-specific associations were estimated using time-stratified case-crossover analyses with conditional quasi-Poisson regression and pooled via multivariate random-effects meta-analysis. Interactions between O3 and temperature were assessed on additive and multiplicative scales. A total of 610,613 cardiac-origin OHCA cases were analyzed. A nonlinear association between O3 and OHCA was observed, with a threshold near 60 ppb. At extreme heat (99th percentile temperature), a 10 ppb increase in O3 above this threshold was associated with a relative risk of 1.04 (95% CI: 1.03-1.05). Both additive (RERI = 0.01; 95% CI: 0.00-0.03) and multiplicative (p < 0.01) interactions indicated synergistic effects. Elevated temperature amplified the adverse cardiovascular effects of O3, and vice versa, highlighting the importance of integrated heat and air quality management strategies under a warming climate.",
+   "abstract_zh": "",
+   "journal": "Environ Health (Wash)",
+   "date": "2026-07-17",
+   "authors": "Yang Z 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6122066/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43080640/",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42464097",
@@ -15089,7 +15796,8 @@
     "EMS教育",
     "止血帶",
     "骨盆固定",
-    "外傷"
+    "外傷",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
@@ -18860,6 +19568,28 @@
    "added": "2026-09-13"
   },
   {
+   "pmid": "",
+   "doi": "10.1016/j.aiemed.2026.100023",
+   "pmcid": "",
+   "title": "Development and Internal Validation of a Gradient Boosting Machine Learning Model to Predict Resuscitation Decisions in Out-of-Hospital Cardiac Arrest from Emergency Medical Services Dispatcher Text",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "Artificial Intelligence in Emergency Medicine",
+   "date": "2026-06-01",
+   "authors": "Stewart McMorran 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://doi.org/10.1016/j.aiemed.2026.100023",
+   "url": "https://doi.org/10.1016/j.aiemed.2026.100023",
+   "translation": "",
+   "added": "2026-11-30"
+  },
+  {
    "pmid": "42297407",
    "doi": "10.1046/j.1365-2044.2003.03258.x",
    "pmcid": "PMC5600219",
@@ -21090,6 +21820,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42066240/",
    "translation": "",
    "added": "2026-09-13"
+  },
+  {
+   "pmid": "42206001",
+   "doi": "10.3389/fpsyt.2026.1846003",
+   "pmcid": "",
+   "title": "RESCUE- expected usefulness and willingness to participate in a trauma-informed group intervention for coping with traumatic work experiences in the emergency medical services",
+   "title_zh": "",
+   "abstract": "Emergency Medical Services personnel (EMS) are confronted with potentially highly stressful and traumatic occupational experiences, placing them at high-risk for mental disorders. Avoidant coping mechanisms, internalized and occupational stigma not only impede disclosure of and processing the incident-related stress but also weaken the overall resilience of the EMS. Effective interventions are needed that operate both at the individual and group level. The aim of this study was to investigate the expected usefulness and willingness to participate in a trauma-informed intervention (Facts derived from Narrative Exposure Therapy, NETfacts). A total of 256 German EMS (67.19% men, 32.81% women) participated in the online survey. We assessed the expected usefulness and willingness to participate in NETfacts, critical incident-related stress (EMS Critical Incident Inventory EMS-CII), burnout symptoms (Professional Quality of Life ProQOL), age and work experience. Overall, about half of the EMS expected NETfacts to be at least somewhat useful, and reported a generally willingness to participate. Expected usefulness was neither associated with critical incident-related stress nor burnout symptoms. Younger participants (<35 years) showed a generally higher willingness to participate than older participants. However, the willingness is across both age groups positively associated with higher levels of critical incident-related stress. Nevertheless, burnout symptoms and the willingness are negatively associated among participants age 35 and older, while remaining stable among their younger colleagues. Early, trauma-informed and age-sensitive prevention programs are needed to mitigate the adverse effects of critical incidents among EMS. Our study presents EMS preferred circumstances…",
+   "abstract_zh": "",
+   "journal": "Frontiers in Psychiatry",
+   "date": "2026-05-12",
+   "authors": "Jana Austel 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1846003/pdf",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42206001/",
+   "translation": "",
+   "added": "2026-11-30"
   },
   {
    "pmid": "42114451",
@@ -26110,7 +26862,7 @@
    "sources": [
     "semanticscholar"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.36740/emems202601106",
    "url": "https://doi.org/10.36740/emems202601106",
    "translation": "",
    "added": "2026-08-31"
@@ -63865,7 +64617,8 @@
     "氣道",
     "外傷",
     "EMS教育",
-    "骨盆固定"
+    "骨盆固定",
+    "OHCA"
    ],
    "sources": [
     "semanticscholar"
