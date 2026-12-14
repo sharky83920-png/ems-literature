@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "papers": [
   {
    "pmid": "",
@@ -41,10 +41,262 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aas.70400",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43107825/",
    "translation": "",
    "added": "2026-12-07"
+  },
+  {
+   "pmid": "43157944",
+   "doi": "10.1111/aas.70405",
+   "pmcid": "",
+   "title": "Exploring Barriers to Video Laryngoscope Recording of Tracheal Intubations in Everyday Clinical Practice: A Survey Study.",
+   "title_zh": "",
+   "abstract": "Modern video laryngoscopes enable integrated video recording during airway management, supporting medical education, procedural documentation, and clinical research. However, when healthcare professionals in Denmark were asked to record all tracheal intubations for a research project, only about 50% of procedures were documented, and the underlying barriers remain poorly understood. This study investigated healthcare professionals' perceptions of barriers and facilitators related to implementing video-recorded intubations. A cross-sectional survey using a modified 14-item Normalization Measure Development (NoMAD) questionnaire was conducted among healthcare professionals from 25 hospital and prehospital departments with access to video-recording laryngoscopes, alongside a separately reported survey. Participating departments were encouraged to record all tracheal intubations from March 2024 to December 2025. Perceived barriers were assessed using the modified NoMAD questionnaire with Likert-scale responses (1 = strongly disagree, 5 = strongly agree) while free-text responses were grouped into recurring descriptive categories. Of 305 healthcare professionals who completed the survey, 27 were excluded due to duplicate or incomplete responses. NoMAD items indicated high support for video-recorded tracheal intubations, particularly within cognitive participation (continued support: mean ± standard deviation 4.31 ± 0.71) and collective action (integration into daily work: 3.96 ± 0.88). Participants agreed that recording of tracheal intubations was a legitimate part of their work (4.10 ± 0.77), were willing to collaborate with colleagues to record tracheal intubations (4.07 ± 0.77) and intended to continue supporting recording intubations (4.31 ± 0.71). Recording tracheal int…",
+   "abstract_zh": "",
+   "journal": "Acta Anaesthesiol Scand",
+   "date": "2027-01-01",
+   "authors": "Lauritsen JV 等",
+   "tags": [
+    "氣道"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157944/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43167601",
+   "doi": "10.1161/cir.0000000000001128",
+   "pmcid": "PMC11345691",
+   "title": "The recovery position may kill - in out-of-hospital cardiac arrest: layperson CPR courses need to highlight the context when applying the recovery position.",
+   "title_zh": "",
+   "abstract": "The recovery position (RP) is designed to be used for unconscious patients with stable circulation. However, in out-of-hospital cardiac arrest (OHCA) the RP may conflict with the priority of immediate chest compressions. This contribution reassesses risks of RP use by lay rescuers and implications for cardiopulmonary resuscitation (CPR) education. Narrative review of the available literature. Evidence supporting RP use is limited and indirect, with very low certainty and no established causal benefit. In contrast, reports of OHCA demonstrate inappropriate RP use by laypersons instead of CPR, occurring in more than 20% of cases in one study and paradoxically being more frequent among recently trained rescuers. Several mechanisms may contribute. Cardiac arrest is often poorly recognized, particularly when agonal breathing is present, and lateral positioning may impede recognition of absent normal breathing. CPR courses may allocate substantial time to RP, reinforce it through practical rehearsal, and fail to correct inappropriate use in simulation. Additionally, the term \"recovery position\" may provide misleading reassurance through framing. Given the importance of chest compressions in OHCA and the uncertain benefits of RP for unconscious patients, risks of inappropriate RP use may outweigh potential benefits. Basic CPR courses should prioritize cardiac-arrest recognition, dispatcher guidance, and chest compressions, while RP should not be a learning objective at the basic level. In extended courses, RP should be contextualized and taught only after CPR competence. The terms 'lateral position' or 'patent airway position' may reduce this effect. Sequential training and further research are needed.",
+   "abstract_zh": "",
+   "journal": "Int J Emerg Med",
+   "date": "2026-12-10",
+   "authors": "Breckwoldt J 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11345691/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167601/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43166672",
+   "doi": "10.1016/j.accpm.2026.102015",
+   "pmcid": "",
+   "title": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
+   "title_zh": "",
+   "abstract": "Data regarding post-arrest anaesthesia (PAA) and prehospital survival after out-of-hospital cardiac arrest (OHCA) are lacking. We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC). In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Unconscious adults after ROSC were included. Patients with traumatic or anaesthetic-induced cardiac arrest, do-not-resuscitate orders, palliative treatment limitations, or incomplete data were excluded. PAA exposure was defined as administration of any analgesic, hypnotic, or neuromuscular blocking agent after ROSC. The primary outcome was survived event, defined as hospital arrival with ongoing spontaneous circulation. Re-arrest was assessed as a secondary outcome. Propensity score analysis with overlap weights was performed to adjust for baseline differences. Among 750 eligible patients, 520 (69.3%) received PAA. In the complete-case population (n = 655), PAA was associated with higher odds of survived event (n = 508 (77.6%); odds ratio (OR): 4.30, 95% confidence interval (CI): 2.34-7.90, p < 0.0001). PAA was also associated with lower odds of re-arrest (n = 262 (40.0%); OR: 0.35, 95% CI: 0.21-0.59, p < 0.0001). PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest. These findings do not suggest an excess risk of reduced early prehospital survival associated with PAA.",
+   "abstract_zh": "",
+   "journal": "Anaesth Crit Care Pain Med",
+   "date": "2026-12-10",
+   "authors": "Sónyi-Reinker J 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166672/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43179665",
+   "doi": "10.1016/j.injury.2026.113966",
+   "pmcid": "",
+   "title": "Association between prehospital tourniquet use and adverse events in civilian trauma patients.",
+   "title_zh": "",
+   "abstract": "Prehospital tourniquet use has become widespread in both civilian and military trauma care because of its effectiveness in controlling life-threatening extremity hemorrhage. However, concerns remain about potential complications, particularly with the increasing use of tourniquets by nonspecialists and the risk of prolonged ischemia. To evaluate the incidence of complications associated with prehospital tourniquet application and identify potential risk factors for adverse outcomes. We conducted a retrospective, two-center observational study at two Level I trauma centers in the Paris region between 2017 and 2024. Patients admitted for severe trauma who had received a prehospital tourniquet were included. The primary outcome was the rate of tourniquet-related complications, classified as severe or non-severe. Secondary outcomes included the appropriateness of tourniquet use, duration of ischemia, and factors associated with complications. Of 4411 trauma patients, 208 met the inclusion criteria. The overall complication rate was 8.7%, including 3 severe complications (1 death and 2 amputations). A high proportion of tourniquets (65.4%) were considered to have been applied inappropriately. The median ischemia duration was 90 min (interquartile range, 55-120). Significant associations were identified between complications and AIS score of > 3, appropriate tourniquet indication, and vasopressor use. Prehospital tourniquet use appears to be associated with a low complication rate, with most adverse events classified as non-severe. Despite the frequent inappropriate application of tourniquets, adverse events were uncommon. These findings emphasize the importance of early reassessment and optimization of tourniquet use rather than restricting its initial application.",
+   "abstract_zh": "",
+   "journal": "Injury",
+   "date": "2026-12-09",
+   "authors": "Georges P 等",
+   "tags": [
+    "止血帶",
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179665/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43160290",
+   "doi": "10.1016/j.resuscitation.2026.111426",
+   "pmcid": "",
+   "title": "Spatial effects of drone delivery of automated external defibrillators across urban, rural and regional contexts.",
+   "title_zh": "",
+   "abstract": "Rapid defibrillation is critical to survival from out-of-hospital cardiac arrest (OHCA). Drone delivery of automated external defibrillators (AEDs) may shorten the time to defibrillator arrival, but the geographical settings in which drones outperform road ambulance, and the magnitude of any time savings, are not well understood. We modelled five New South Wales regions of varying settlement size and topography, using Census resident populations as potential patients. Defibrillator delivery times by road ambulance and by drone (using international medical drone specifications) were compared under two dispatch strategies: 1) from the nearest ambulance base or hospital and 2) only from the nearest hospital. Outcomes were population coverage, the population reached by drone at least 3 minutes sooner, and the mean time saved in this population. Sensitivity to the 3-minute threshold was tested. Among residents reached by drone at least 3 minutes sooner, mean time savings ranged from 5.6 - 12.8 minutes. The population coverage shows a trade-off between absolute reach and proportional benefit. Drone benefit was greatest in mountainous and coastal terrain and was sensitive to dispatch strategy in some regions. Benefits were observed in all regions regardless of the time advantage threshold. Drone delivery may reduce time to defibrillator arrival across urban, regional and rural settings. The magnitude of benefit depends on both the built environment (residential density and road network) and the natural environment (terrain and geographic features).",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-09",
+   "authors": "Song C 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160290/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43155968",
+   "doi": "10.1177/09697330261515061",
+   "pmcid": "",
+   "title": "Respecting patient autonomy in prehospital resuscitation: A concept analysis.",
+   "title_zh": "",
+   "abstract": "BackgroundOut-of-hospital cardiac arrest (OHCA) requires resuscitation decisions within minutes, when the patient cannot communicate. Respect for autonomy is theorised largely around a capable, communicating patient, which limits its usefulness in prehospital practice.Research aimTo clarify how respect for patient autonomy is operationalised in prehospital resuscitation decision-making for OHCA by identifying its defining attributes, antecedents, consequences and empirical referents.Research designWalker and Avant's eight-step concept analysis, informed by a systematic search reported according to PRISMA 2020 and PRISMA-S, of Scopus, Web of Science, MEDLINE, CINAHL, Crossref, OpenAlex and guideline repositories (January 2015-June 2026).Participants and research contextTwenty-six sources (empirical studies, reviews, guidelines and normative analyses) were analysed. Two reviewers screened records independently (κ = 0.92 at full-text stage).Ethical considerationsNo ethical approval was required because only published literature was analysed.FindingsThree defining attributes were identified: anticipatory volition, relational constitution and epistemic verifiability. They were organised into an Anticipatory Relational Autonomy (ARA) framework across three phases: anticipation, attestation and aftercare. Dignity and non-maleficence were classified as co-operating principles that constrain every decision and govern it when prior wishes cannot be established. Epistemic verifiability, the capacity to identify and authenticate prior wishes during the arrest, was the most vulnerable attribute: only four sources assessed whether documented preferences were available, and none measured retrieval time.ConclusionsA patient's prior preference exists whether or not it is found; whether …",
+   "abstract_zh": "",
+   "journal": "Nurs Ethics",
+   "date": "2026-12-08",
+   "authors": "Yulianto P 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155968/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43155862",
+   "doi": "10.1002/wjs.70725",
+   "pmcid": "",
+   "title": "Performance of the Norwegian Trauma Triage Criteria: A Nationwide Cohort Study Employing a Composite Definition of Severe Injury.",
+   "title_zh": "",
+   "abstract": "Prehospital trauma team activation (TTA) is guided by standardized triage criteria intended to identify severely injured patients. The Norwegian trauma triage protocol is based on Centers for Disease Control and Prevention (CDC) Field Triage Guidelines. The aim of this study was to validate findings from previous studies, which have reported suboptimal overtriage and undertriage rates, highlighting the need for large-scale validation. We conducted a nationwide registry-based observational cohort study using data from the National Trauma Registry during the period 2022-2024. After excluding patients transferred from other hospitals and patients without prehospital activity, 27,289 patients were included in the dataset. Overtriage was defined as meeting a specific criterion in the absence of severe injury, rather than using the traditional definition of TTA without severe injury, as the aim was to evaluate the triage criteria. Overtriage and positive predictive values (PPVs) were calculated for the overall protocol, criteria groups, and individual criteria. Injury severity was evaluated using a composite outcome of Injury Severity Score (ISS) > 15 or the need for emergency procedures. Among 17,048 patients with a recorded national criterion, median ISS was 4. Overall, 13.4% (2284/17,048) of patients had an ISS > 15, and 547 additional patients required an emergency intervention despite ISS < 15, yielding a composite severe injury rate of 16.6% (2831/17,048). Overall overtriage was 83.4% (14,217/17,048) and varied across criterion groups with rates of 66.9% for physiologic criteria, 83.3% for anatomic criteria, 94.0% for mechanism of injury (MOI) criteria and 85.3% for patient factors. Clinical undertriage, defined as the absence of trauma team activation (TTA) in patients…",
+   "abstract_zh": "",
+   "journal": "World J Surg",
+   "date": "2026-12-08",
+   "authors": "Buljo GB 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155862/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43147289",
+   "doi": "10.1080/10903127.2023.2272196",
+   "pmcid": "",
+   "title": "Development of the REDPEN score for prehospital risk stratification of severe hemorrhage in penetrating trauma: a retrospective cohort study from the Traumabase® registry.",
+   "title_zh": "",
+   "abstract": "Severe hemorrhage (SH) is a cause of morbidity and mortality after penetrating trauma. Existing prehospital hemorrhage alerts and massive transfusion prediction scores were mainly developed in blunt trauma and may not adequately capture the rapid progression of bleeding in penetrating injury. We aimed to develop a simple prehospital tool-the REDPEN (RED flags for PENetrating trauma) score-to identify patients at risk of SH before hospital arrival. SH was defined by at least one of the following: base excess ≤ - 5 mEq.L- 1 together with shock index (SI) > 1 on hospital admission, packed red blood cell transfusion in the resuscitation room, transfusion of ≥ 4 packed red blood cell units within 6 h, immediate hemorrhage-control procedure, or death from hemorrhage within 24 h. A point-based REDPEN score (1 point per predictor) was derived using logistic regression in a derivation set and assessed in a validation set. Different thresholds were examined for risk stratification. The final sample included 4003 adult penetrating trauma patients from the Traumabase® registry, of whom 619 (16%) had SH. Baseline characteristics were comparable between derivation (n = 2802) and validation (n = 1201) sets. Six prehospital variables were retained: SI > 1, mean arterial pressure ≤ 70 mmHg, capillary hemoglobin ≤ 13 g/dL, prehospital orotracheal intubation, abdominal wound location, and gunshot wound. The REDPEN score (0-6) showed an area under the curve of 0.80 (95% CI 0.78-0.82) in the derivation set and 0.82 (95% CI 0.78-0.85) in the validation set. In the validation set, at the main threshold of ≥ 2 points, sensitivity was 0.85, specificity 0.67, negative predictive value 0.96, positive predictive value 0.32, positive likelihood ratio 2.59, and negative likelihood ratio 0.22. At the…",
+   "abstract_zh": "",
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-12-07",
+   "authors": "Martinez T 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147289/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43175551",
+   "doi": "10.1016/j.annemergmed.2019.12.003",
+   "pmcid": "PMC13366920",
+   "title": "Final Documented Airway Use and Device Transitions in Adult Out-of-Hospital Cardiac Arrest: A Retrospective Descriptive Emergency Medical Services Study.",
+   "title_zh": "",
+   "abstract": "Background/Objectives: Regional emergency medical services (EMS) records can describe airway use and device transitions during out-of-hospital cardiac arrest (OHCA). We examined final documented endotracheal intubation (ETI) and laryngeal tube (LT) use, their distribution by EMS team type, and documented transitions in adult OHCA. Methods: This retrospective descriptive study used EMS records from Wroclaw and surrounding districts in 2023. Two investigators independently reviewed records, with third-investigator adjudication, and records from the same event were combined. Analyses focused on device distributions and transitions. Death and discontinuation flags were described separately; exploratory regression analyses are reported in the supplement. Results: Screening 1042 EMS response records yielded 823 events: 248 (30.1%) classified as ETI and 575 (69.9%) as LT. LT was recorded in 467/651 (71.7%) basic-team events and 108/172 (62.8%) specialist-team events. Failed ETI followed by LT was documented in 27 events, representing 4.7% of final-LT events and 3.3% of the cohort. A post hoc narrative review identified LT followed by ETI in 13/248 (5.2%) final-ETI events. Complete procedure sequences were not reconstructed for the cohort. Conclusions: LT was the more frequent final documented device in this selected regional cohort. The recorded transitions show that final-device groups include different sequences of care. These findings describe regional airway practice but do not establish comparative device effectiveness.",
+   "abstract_zh": "",
+   "journal": "J Clin Med",
+   "date": "2026-12-07",
+   "authors": "Raczyński A 等",
+   "tags": [
+    "氣道",
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13366920/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175551/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43148040",
+   "doi": "10.1080/10903127.2026.2774325",
+   "pmcid": "",
+   "title": "Association of Breathing Verification Diagnostic Tool Use and Time to Telecommunicator-Assisted Cardiopulmonary Resuscitation in Out-of-Hospital Cardiac Arrest.",
+   "title_zh": "",
+   "abstract": "Recognition of out-of-hospital cardiac arrest (OHCA) can be challenging when an unconscious patient appears to be breathing. We evaluated whether breathing verification tool use was associated with time to telecommunicator-assisted cardiopulmonary resuscitation CPR (T-CPR), arrest recognition, and clinical outcomes. We conducted a single-center observational retrospective cohort study of OHCA calls from 2016-2025 involving unconscious patients with uncertain breathing for whom T-CPR was indicated. Calls with bystander-initiated CPR, absent or reportedly normal breathing, or incomplete assessments were excluded. The primary outcome was time to first chest compression. Secondary outcomes included recognition, time to recognition, T-CPR initiation, and survival. Cox regression was used for time-to-event analyses and logistic regression for clinical outcomes. Of all 921 nontraumatic treated OHCA calls, 224 met inclusion criteria. The breathing verification tool was used in 132 (58.9%) calls. Recognition was similar in the breathing verification tool and non-breathing verification tool groups (84.8% vs 81.5%; adjusted OR, 1.52; 95% CI, 0.72-3.21). Among 186 calls, recognition occurred later in the breathing verification tool group (3.1 vs 2.1 minutes; adjusted HR, 0.61; 95% CI, 0.44-0.83). T-CPR was initiated in 165 (73.7%) of all calls with evidence of breathing, 99 (75.0%) in the breathing verification tool group versus 66 (71.7%) in the non-breathing verification tool group. Time to chest compression was 4.7 versus 3.9 minutes. Breathing verification tool use was not associated with time to first chest compression (adjusted HR, 0.89; 95% CI, 0.65-1.22). Breathing verification tool use was not significantly associated with time to first telecommunicator-assisted chest comp…",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-07",
+   "authors": "Palatinus HN 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148040/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43148028",
+   "doi": "10.1080/10903127.2026.2765890",
+   "pmcid": "",
+   "title": "Beyond the Chatbot: Artificial Intelligence in Paramedic Education.",
+   "title_zh": "",
+   "abstract": "Artificial intelligence, and large language models in particular, are increasingly visible in health professions education, including paramedic and emergency medical services training. The pertinent question is no longer whether artificial intelligence will be used in paramedic education, but how it can be integrated in ways that support learner competence without substituting for sound pedagogy. This Education and Practice article presents a narrative, practice-oriented synthesis for paramedic educators, drawing on resuscitation education guidelines, peer-reviewed studies of generative artificial intelligence in health professions education, relevant evidence from emergency medicine and resuscitation education, and references from the German-language article on which this manuscript is based. Literature selection was narrative and purposive rather than systematic. We focus on education and training, not clinical decision-making or active patient care, with responsibility remaining with human educators. We identify four domains in which artificial intelligence may offer educational value for paramedic education: scenario variation for prehospital simulation, structured debriefing, adaptive preparation for oral and practical examinations, and educator-side preparation of teaching materials and literature updates. Claims should be tempered for artificial intelligence translation and pill-identification applications, which are better framed as teaching prompts about communication and medication safety than as unsupervised field tools. Persistent risks include hallucination, bias, opaque data handling, and displacement of effortful learning. Artificial intelligence will neither replace paramedic education nor automate clinical judgment. Used as a tool, not as an authority, …",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-07",
+   "authors": "Schröder T 等",
+   "tags": [
+    "EMS教育"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "43142240",
@@ -64,7 +316,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1177/00031348261515207",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43142240/",
    "translation": "",
    "added": "2026-12-07"
@@ -132,7 +384,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.jstage.jst.go.jp/article/internalmedicine/advpub/0/advpub_8378-26/_pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43127202/",
    "translation": "",
    "added": "2026-12-07"
@@ -149,7 +401,8 @@
    "date": "2026-12-02",
    "authors": "Abdulrhman Mouhsen Ali Alshammari 等",
    "tags": [
-    "止血帶"
+    "止血帶",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -174,7 +427,8 @@
     "EMS教育"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "semanticscholar"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43122400/",
@@ -323,7 +577,7 @@
   {
    "pmid": "43144367",
    "doi": "10.2147/ijgm.s651391",
-   "pmcid": "",
+   "pmcid": "PMC6080954",
    "title": "Association of Emergency Medical Service Team Dynamics with Prehospital Vascular Access and Time to First Epinephrine in Out-of-Hospital Cardiac Arrest: A Retrospective Cohort Study.",
    "title_zh": "",
    "abstract": "Vascular access enables drug administration during out-of-hospital cardiac arrest (OHCA). Evidence is limited on how emergency medical service (EMS) crew composition relates to successful prehospital vascular access and how prehospital vascular access relates to the interval from emergency department (ED) arrival to the first epinephrine dose administered in the ED. This retrospective cohort study included 1085 adult non-traumatic OHCA patients. Patients were classified according to the final documented successful prehospital vascular access route into three groups: no successful prehospital vascular access, prehospital intraosseous access (pre-H IO), and prehospital intravenous access (pre-H IV). We examined the associations of emergency medical technician (EMT) team size (≥4 personnel) and paramedic (EMT-P) ratio with the establishment of vascular access. Multivariable logistic regression assessed the association of EMT crew composition and prehospital vascular access routes with survival to hospital discharge and time to in-hospital epinephrine administration. Compared with crews of fewer than four EMTs, crews of four or more EMTs had higher adjusted odds of documented prehospital IV access (aOR 1.80) and IO access (aOR 1.81), each compared with no successful prehospital vascular access. An EMT-P proportion of ≥50% was associated with higher adjusted odds of documented prehospital IV access (aOR 10.05) and IO access (aOR 6.91), compared with no successful prehospital vascular access. Successful prehospital vascular access was associated with a shorter interval from emergency department arrival to the first epinephrine dose administered there (median, 1.5 min for IO, 2.0 min for IV, and 2.5 min for no successful prehospital access). In the inverse probability of treat…",
@@ -335,12 +589,81 @@
     "OHCA"
    ],
    "sources": [
-    "europepmc"
+    "europepmc",
+    "pubmed"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080954/",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43144367/",
    "translation": "",
    "added": "2026-12-07"
+  },
+  {
+   "pmid": "43169539",
+   "doi": "10.1016/j.resuscitation.2017.06.017",
+   "pmcid": "PMC9164717",
+   "title": "Cardiopulmonary resuscitation (CPR) and automated external defibrillator (AED) knowledge and attitude among police officers in Namibia: a cross-sectional survey.",
+   "title_zh": "",
+   "abstract": "Out-of-Hospital Cardiac Arrest (OHCA) is a global health challenge, with Cardiopulmonary Resuscitation (CPR) and Automated External Defibrillators (AEDs) critical for survival. This study assessed CPR and AED training, knowledge, attitude, and willingness among Police officers (POs) in Windhoek, Namibia. A descriptive cross-sectional survey was conducted in 2023 among Namibian Police and Windhoek City Police officers using convenience sampling. The questionnaire adapted questions from existing literature, was refined and validated by three experts, and piloted among ten participants. The self-administered questionnaire was distributed via generic staff email and WhatsApp groups, while four trained assistant researchers also administered the questionnaire at police stations and recorded participants' responses verbatim. CPR knowledge was assessed using dichotomous items and classified according to Bloom's cut-off points; attitudes were summarised at item level. Eligible participants were POs with ≥1 year of experience in operational, crime prevention, or traffic units. Of the 82 POs, most were male (64.6%), aged 36-45 years and worked in Crime Prevention and Operations. Overall, 30.5% of participants were CPR-trained, most trained ≥3 years ago, while none were AED-trained. Mean CPR-knowledge was 41.2% (95% CI 30.6% - 51.8%). Most participants expressed positive attitudes and willingness towards CPR and AED training.The estimated prevalence of CPR-trained POs was 34.5% (95% CI: 25.3%-45.0%; ±9.96% margin of error; Agresti-Coull). The Kuder-Richardson-20 coefficient for the CPR-knowledge items was 0.646 (95% CI 0.35-0.79), indicating moderate internal consistency. This is the first study in Namibia to determine CPR and AED training and evaluate CPR and AED knowledge and at…",
+   "abstract_zh": "",
+   "journal": "Afr J Emerg Med",
+   "date": "2026-12-01",
+   "authors": "Kamati JH 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9164717/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169539/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "43163289",
+   "doi": "10.1016/j.eclinm.2026.104368",
+   "pmcid": "PMC13849351",
+   "title": "Corrigendum to \"Steroid, thiamine, and ascorbic acid for comatose out-of-hospital cardiac arrest survivors (STAR): a randomised, placebo-controlled, phase 2 trial\".",
+   "title_zh": "",
+   "abstract": "[This corrects the article DOI: 10.1016/j.eclinm.2026.104191.].",
+   "abstract_zh": "",
+   "journal": "EClinicalMedicine",
+   "date": "2026-12-01",
+   "authors": "Kim YJ 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13849351/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43163289/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "",
+   "doi": "10.64784/421",
+   "pmcid": "",
+   "title": "Traumatic Spinal Cord Injury in Contact Sports: Integrating Prehospital Neuroprotection, Spinal Motion Restriction, and Early Surgical Decompression to Optimize Neurological Recovery",
+   "title_zh": "",
+   "abstract": "Traumatic spinal cord injury in contact and collision sports represents a neurological emergency characterized by primary mechanical damage and progressive secondary pathophysiological disturbances that may compromise neurological preservation and long-term functional recovery. This study aimed to critically examine scientific evidence concerning prehospital neuroprotection, spinal stabilization strategies, and early surgical decompression, emphasizing clinical relevance, therapeutic limitations, and potential integration within acute management pathways. A structured narrative synthesis with a comparative and integrative approach draws upon published investigations and clinical practice guidelines addressing injury biomechanics, secondary neurological injury, prehospital management, hemodynamic stabilization, pharmacological neuroprotection, and surgical timing. Axial compression, excessive cervical flexion or extension, and rotational loading were identified as relevant mechanisms of sports-related spinal trauma. Ischemia, excitotoxicity, oxidative stress, neuroinflammation, and microvascular dysfunction provide the biological rationale for early physiological stabilization. Evidence is insufficient to establish universal neurological superiority of rigid immobilization over individualized spinal motion restriction. Contemporary hemodynamic recommendations suggest a lower mean arterial pressure augmentation limit of 75–80 mmHg and an upper limit of 90–95 mmHg for three to seven days, although evidence certainty remains very low. Pharmacological neuroprotection remains limited, particularly regarding high-dose methylprednisolone. STASCIS reported improvement of at least two AIS grades in 19.8% of patients undergoing decompression before 24 hours, compared with 8.8% aft…",
+   "abstract_zh": "",
+   "journal": "IECCMEXICO",
+   "date": "2026-12-01",
+   "authors": "Ricardo Antonio Miranda Lepe 等",
+   "tags": [
+    "脊椎運動限制"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://ieccmexicojournal.com/index.php/publishing/article/download/305/309",
+   "url": "https://doi.org/10.64784/421",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "43121613",
@@ -434,6 +757,28 @@
    "added": "2026-11-30"
   },
   {
+   "pmid": "43157155",
+   "doi": "10.1016/j.acepjo.2026.100542",
+   "pmcid": "PMC8825402",
+   "title": "Geographical Analysis of Trauma Center Access From Amtrak Stations and Routes Across the United States.",
+   "title_zh": "",
+   "abstract": "Train disasters have caused significant mortality and morbidity globally, with incidents occurring either at stations or along routes due to derailments. Many of these stations and route segments are located in rural portions of the country with uncertain access to high-level trauma care in the event of a mass casualty incident. This analysis evaluated access to level I adult and pediatric trauma centers along passenger rail or bus routes and stations across the United States. This was a cross-sectional study utilizing network analysis in ArcGIS to create 30-minute and 60-minute flight and drive-time polygons showing overlap between National Railroad Passenger Corporation (Amtrak) passenger rail and bus stations, the points along their routes, and all level I trauma centers in the United States using data from the Bureau of Transportation Statistics and the Trauma Center Association of America. Approximately 90.3% of Amtrak stations and routes (590,643/654,018 data points) are within a 60-minute flight-time radius, while the remaining 9.7% (63,375/654,018 data points) are outside that radius, facing increased travel times if traumatic incidents occur. The New England division of the Northeast region has the best access to level I trauma centers from passenger rail or bus stations and routes, while the Mountain division of the West region has the worst access. Over 90% of Amtrak stations and large portions of their routes have reasonable access to level I trauma centers, while nearly 10% may be medically vulnerable due to larger transit times. Risk mitigation for these areas can include improved training for security personnel and nonlevel I trauma center personnel, plus repositioning of Emergency Medical Services and air ambulance bases. Future research should evaluate …",
+   "abstract_zh": "",
+   "journal": "J Am Coll Emerg Physicians Open",
+   "date": "2026-11-28",
+   "authors": "Leone RM 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825402/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157155/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
    "pmid": "43103577",
    "doi": "10.1016/j.resuscitation.2026.111417",
    "pmcid": "",
@@ -514,7 +859,8 @@
    "date": "2026-11-27",
    "authors": "Salar Dasdar 等",
    "tags": [
-    "止血帶"
+    "止血帶",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -638,6 +984,29 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43097478/",
    "translation": "",
    "added": "2026-11-30"
+  },
+  {
+   "pmid": "43168935",
+   "doi": "10.1093/europace/euf229",
+   "pmcid": "PMC12722002",
+   "title": "Sex differences in out-of-hospital cardiac arrest outcomes before and during the COVID-19 pandemic: a cohort study from Zhengzhou, China.",
+   "title_zh": "",
+   "abstract": "Studies prior to the COVID-19 pandemic have demonstrated significant sex disparities in out-of-hospital cardiac arrest (OHCA) outcomes, with women experiencing lower survival rates despite comparable rates of return of spontaneous circulation (ROSC). The COVID-19 pandemic profoundly disrupted emergency medical services and reshaped the epidemiology of OHCA. However, whether the pandemic period was associated with changes in the magnitude or pattern of sex disparities remains unknown. This study aimed to compare sex-based differences in OHCA characteristics and outcomes between the pre-pandemic and pandemic periods in Zhengzhou, China. Given China's OHCA survival-to-discharge rate of <1%, prehospital ROSC serves as an early and meaningful endpoint for evaluating resuscitation effectiveness in this setting. We conducted a retrospective cohort study of adult non-traumatic OHCA patients treated by the Zhengzhou Emergency Medical Rescue Center. The pre-pandemic cohort included 3,272 patients (July 2017-June 2020) from our previously published study; the pandemic cohort included 1,432 patients (July 2020-December 2022) from newly collected data. Patient characteristics, Utstein variables, and prehospital ROSC were compared between sexes within each period and across periods. The pre-specified primary model was a parsimonious logistic regression model adjusted for age, arrest location, witnessed status, and EMS response time. Bystander CPR, AED use, initial rhythm, and tracheal intubation were considered potential intermediates and were added sequentially. The sex × pandemic period interaction was tested in the parsimonious model. Subgroup analyses stratified by age and initial rhythm were exploratory. In the pre-pandemic cohort, women accounted for 27.6% of OHCA patients and …",
+   "abstract_zh": "",
+   "journal": "Front Public Health",
+   "date": "2026-11-26",
+   "authors": "Zhang R 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12722002/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43168935/",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "43094246",
@@ -915,6 +1284,29 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43071707/",
    "translation": "",
    "added": "2026-11-30"
+  },
+  {
+   "pmid": "43175156",
+   "doi": "10.1016/j.carrev.2024.06.007",
+   "pmcid": "PMC1860800",
+   "title": "Clinical and Anatomical Correlates of Out-of-Hospital Cardiac Arrest in Patients with ST-Elevation Myocardial Infarction.",
+   "title_zh": "",
+   "abstract": "Background: Out-of-hospital cardiac arrest (OHCA) is a severe manifestation of ST-elevation myocardial infarction (STEMI). This study evaluates clinical and angiographic factors associated with OHCA in STEMI patients undergoing primary percutaneous coronary intervention (PCI). Methods: This retrospective study included consecutive STEMI patients undergoing primary PCI at Rambam Health Care Campus between 2010 and 2024. Clinical and angiographic characteristics were compared by pre-hospital OHCA status using multivariable logistic regression. Results: Among 2176 STEMI patients undergoing primary PCI, 135 (6.2%) experienced pre-hospital OHCA. OHCA patients were younger and had higher admission serum creatinine levels. Infarct-related artery distribution differed significantly (p = 0.005), with more frequent LMCA and LAD and less frequent RCA involvement among OHCA patients. Factors independently associated with OHCA were LMCA (OR 6.03, 95% CI 1.16-31.2), LAD (OR 1.81, 95% CI 1.16-2.8), and higher creatinine (OR 1.44, 95% CI 1.17-1.77). Increasing age (OR 0.97 per year, 95% CI 0.95-0.98) and smoking (OR 0.62, 95% CI 0.42-0.90) were inversely associated with OHCA, potentially reflecting survivor bias and residual confounding. Culprit-lesion location, initial TIMI flow, and number of diseased vessels (one, two, or three), did not differ significantly between groups. 30-day mortality was higher with OHCA (21.5% vs. 5.2%, p < 0.001; adjusted HR 6.00, 95% CI 3.86-9.35). Conclusions: Among STEMI patients undergoing primary PCI, resuscitated OHCA was associated with younger age, higher serum creatinine, and more frequent LMCA or LAD involvementm, as well as higher 30-day mortality. Findings may not be generalizable beyond patients who survived to coronary intervention.",
+   "abstract_zh": "",
+   "journal": "J Clin Med",
+   "date": "2026-11-23",
+   "authors": "Habib M 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1860800/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175156/",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "43064335",
@@ -1207,10 +1599,32 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://content.ugeskriftet.dk/sites/default/files/2026-11/A07260585_WEB-ny.pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43129965/",
    "translation": "",
    "added": "2026-12-07"
+  },
+  {
+   "pmid": "43129146",
+   "doi": "10.71480/nmj.v67i6.1450",
+   "pmcid": "",
+   "title": "Presentation and Management Outcome of Traumatic Spinal Injuries in a Nigerian Tertiary Institution: A Prospective Observational Study",
+   "title_zh": "",
+   "abstract": "Background Trauma is a well-recognized cause of spinal injury. Several authors have published papers on spinal trauma with varying presentations and management outcomes. This study aimed to document the presentations, interventions and outcomes of management of spinal trauma and suggest ways to improve outcomes. Methodology This was a one-year prospective observational study. All consecutive patients who presented to the accident and emergency department of the only tertiary hospital in the state with spine surgical capability with spinal trauma were included in this study. Data were collected, and each study concluded when the patient was discharged, dead or signed against medical advice. Results were analyzed using IBM SPSS version 27. Neurological improvement following intervention, as shown by change in American Spinal Injury Association (ASIA) grade, was an outcome measure. Results Twenty-three (23) patients presented with traumatic spinal injury. Mean age distribution was 34.2years and male to female ratio was 10.5:1. It was commonest in age group 21-30years with Motor vehicle accident (47.8%) been the most common mechanism of injury. A P-value of 0.41 shows that there is no relationship between mechanism of injury and severity of injury. The majority of the patients (91.3%) were transported to the hospital in saloon cars without spinal support. Only five of the patients presented within 24hours of injury. Twelve patients presented with ASIA A. Ten patients had surgical intervention. Following intervention, 26.1% of patients had neurological improvement. The case fatality rate in this study was 8.7%. Conclusion Traumatic spinal injury is common in our environment with no prehospital emergency services. Delayed presentation and intervention are very prevalent. Esta…",
+   "abstract_zh": "",
+   "journal": "Nigerian Medical Journal",
+   "date": "2026-11-19",
+   "authors": "N. Brownson 等",
+   "tags": [
+    "脊椎運動限制"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129146/",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "43064650",
@@ -1833,7 +2247,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://avesis.deu.edu.tr/publication/details/ea9f3bc8-26e0-4fb6-a6fa-beeec8c9b2a5/oai",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43025004/",
    "translation": "",
    "added": "2026-11-16"
@@ -2334,7 +2748,8 @@
     "骨盆固定",
     "外傷",
     "OHCA",
-    "止血帶"
+    "止血帶",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -2473,7 +2888,8 @@
     "骨盆固定",
     "外傷",
     "OHCA",
-    "止血帶"
+    "止血帶",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -2526,6 +2942,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43106743/",
    "translation": "",
    "added": "2026-11-30"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.afjem.2026.101173",
+   "pmcid": "",
+   "title": "145. Implementation of a Field Training Officer Program to Support Training in Kenyan and Ugandan Emergency Medical Services",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "African Journal of Emergency Medicine",
+   "date": "2026-11-01",
+   "authors": "Stephanie Dautzenberg 等",
+   "tags": [
+    "EMS教育"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2211419X26002314/pdf",
+   "url": "https://doi.org/10.1016/j.afjem.2026.101173",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "42987442",
@@ -2643,7 +3081,7 @@
    "added": "2026-11-09"
   },
   {
-   "pmid": "",
+   "pmid": "43083466",
    "doi": "10.3390/nursrep16110389",
    "pmcid": "",
    "title": "Bridging the Gap Between Knowledge and Practice: A Cross-Sectional Survey of Debriefing in Prehospital Emergency Service",
@@ -3008,6 +3446,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43016452/",
    "translation": "",
    "added": "2026-11-16"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1186/s12872-026-06926-y",
+   "pmcid": "",
+   "title": "Door-to-balloon performance, determinants, and clinical outcomes in low- and middle-income countries: a systematic review",
+   "title_zh": "",
+   "abstract": "Door-to-balloon (D2B) time is an important quality indicator in the management of ST-segment elevation myocardial infarction (STEMI) treated with primary percutaneous coronary intervention (pPCI). Reperfusion delays remain common in low- and middle-income countries (LMICs). This systematic review evaluated D2B performance, factors associated with timely or delayed reperfusion and reported clinical outcomes in LMIC settings. PubMed and Embase were searched from inception to 1 st August 2026. Studies reporting D2B time, related reperfusion intervals, target attainment, determinants of delay, or associated outcomes among adults with STEMI undergoing pPCI in LMICs were included. Risk of bias was assessed using the Newcastle-Ottawa Scale. Because of substantial clinical and methodological heterogeneity, findings were synthesised narratively. Twenty-four studies collectively enrolling 29,319 patients with STEMI across 11 LMIC settings were included. Conventional study-level D2B estimates ranged from 34 to 169 min. Among 17 studies with conventional D2B estimates that could be classified relative to the 90 min benchmark, 12 reported values consistently within 90 min and five reported values exceeding 90 min; three additional studies reported subgroup or intervention-period estimates spanning the threshold. Reported facilitators included continuous pPCI availability, single-call catheterisation-laboratory activation, simulation-based team training, direct emergency-department-to-catheterisation-laboratory transfer, regular audit and feedback, ambulance presentation, and organised referral networks. Reported barriers included delayed presentation, interhospital transfer, limited emergency medical service utilisation, reduced out-of-hours capacity, financial or administrative pro…",
+   "abstract_zh": "",
+   "journal": "BMC Cardiovascular Disorders",
+   "date": "2026-10-28",
+   "authors": "E. Jamileh 等",
+   "tags": [
+    "脊椎運動限制"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://doi.org/10.1186/s12872-026-06926-y",
+   "url": "https://doi.org/10.1186/s12872-026-06926-y",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "42948796",
@@ -3582,7 +4042,8 @@
     "骨盆固定",
     "外傷",
     "OHCA",
-    "止血帶"
+    "止血帶",
+    "脊椎運動限制"
    ],
    "sources": [
     "semanticscholar"
@@ -5323,7 +5784,8 @@
    "tags": [
     "外傷",
     "OHCA",
-    "止血帶"
+    "止血帶",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -5354,6 +5816,50 @@
    "url": "https://doi.org/10.1093/eurheartj/ehag785.855",
    "translation": "",
    "added": "2026-11-30"
+  },
+  {
+   "pmid": "42994387",
+   "doi": "10.1016/j.ajem.2026.09.051",
+   "pmcid": "",
+   "title": "Administered opioids and benzodiazepines and the interpretation of positive trauma urine drug screens.",
+   "title_zh": "",
+   "abstract": "Urine drug screening (UDS) is routine in trauma care, and results populate trauma registries, quality review, and research. Trauma patients receive opioids and benzodiazepines before urine is collected, so a positive class-matched screen may reflect administered drug rather than pre-injury use. We estimated the magnitude of this effect by drug class and its impact on reported prevalence. Retrospective cohort of all trauma patients at a Level II center, 2023-2024 (n = 2538), of whom 1420 (55.9%) underwent UDS. Medication administration was matched to the corresponding immunoassay channel, with fentanyl analyzed against its dedicated assay and opiate-assay-matched opioid against the opiate assay. Logistic regression adjusted for age, sex, Injury Severity Score, activation, intubation, and substance use disorder. Treatment-associated positives were estimated by g-computation with bootstrap confidence intervals; cannabinoids, amphetamines, and cocaine were negative controls. Class-matched positivity greatly exceeded unexposed positivity: 70.0% versus 12.5% for the fentanyl assay (adjusted odds ratio [aOR] 15.3, 95% CI 11.5-20.4), 59.0% versus 19.0% for the opiate assay given an opiate-assay-matched opioid (aOR 5.9), and 51.6% versus 8.9% for benzodiazepines (aOR 6.1). Restricting exposure to pre-hospital administration, which necessarily precedes collection, preserved the effect (fentanyl aOR 19.9). Negative controls showed minimal association (amphetamine aOR 1.1). By g-computation, an estimated 62.8% (56.9-68.6) of fentanyl-assay positives, 33.7% of opiate positives, and 29.3% of benzodiazepine positives were associated with administered drug. Any-positive prevalence was 64.4% overall and 37.3% among patients given neither class. Administered fentanyl was associated with …",
+   "abstract_zh": "",
+   "journal": "Am J Emerg Med",
+   "date": "2026-10-01",
+   "authors": "Potts C 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42994387/",
+   "translation": "",
+   "added": "2026-12-14"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1093/eurpub/ckag169.1574",
+   "pmcid": "",
+   "title": "Language barriers and limited language proficiency in patients in emergency care: a scoping review",
+   "title_zh": "",
+   "abstract": "Abstract Background Language barriers in prehospital emergency medical services (EMS) pose significant risks to patient safety, timeliness of care and health equity in diverse health systems. This study aims to map evidence on communication barriers and identify system-level responses for patients with limited language proficiency in EMS. Methods A scoping review was conducted following Arksey and O’Malley’s framework and PRISMA-ScR guidelines. Five databases (Web of Science, Embase, CINAHL, Nursing & Allied Health, PsycINFO) were searched in March 2025, with no restrictions on publication date. Studies published in English and examining patient-provider communication in prehospital EMS settings involving LPP populations were included. Results Of 1,438 records, 21 studies from 11 countries were included, covering over 2.3 million encounters. Language barriers were consistently associated with delays in dispatch and care (n = 18), reduced diagnostic accuracy (n = 12), and intervention strategies (n = 9). Communication challenges were most evident during emergency calls and on-scene care, leading to misinterpretation of symptoms and incomplete patient histories. Informal interpretation (e.g., family members) was commonly used despite concerns about accuracy and confidentiality. Interventions included telephone interpretation, simplified dispatch protocols, multilingual visual tools, and cultural competence training, although most were small-scale with limited evaluation. Conclusions Language barriers in EMS represent a structural gap affecting dispatch accuracy, clinical decision-making, and continuity of care. Current practices rely on informal solutions, reflecting a lack of standardized protocols and system-level preparedness. Strengthening EMS requires interpreter int…",
+   "abstract_zh": "",
+   "journal": "European Journal of Public Health",
+   "date": "2026-10-01",
+   "authors": "K. Michalska 等",
+   "tags": [
+    "脊椎運動限制"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://academic.oup.com/eurpub/article-pdf/36/Supplement_5/ckag169.1574/72464941/ckag169.1574.pdf",
+   "url": "https://doi.org/10.1093/eurpub/ckag169.1574",
+   "translation": "",
+   "added": "2026-12-14"
   },
   {
    "pmid": "42814427",
@@ -8798,7 +9304,8 @@
    "date": "2026-09-01",
    "authors": "S. J 等",
    "tags": [
-    "外傷"
+    "外傷",
+    "EMS教育"
    ],
    "sources": [
     "semanticscholar"
@@ -33947,7 +34454,7 @@
     "europepmc",
     "semanticscholar"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://osf.io/qcm26",
    "url": "https://pubmed.ncbi.nlm.nih.gov/41547085/",
    "translation": "",
    "added": "2026-07-02"
@@ -65230,6 +65737,28 @@
    "url": "https://doi.org/10.5339/jemtac.2026.51",
    "translation": "",
    "added": "2026-11-09"
+  },
+  {
+   "pmid": "",
+   "doi": "10.21203/rs.3.rs-9268709/v1",
+   "pmcid": "",
+   "title": "Quality of prehospital emergency care at high altitude: a randomized assessor-blinded simulation crossover study",
+   "title_zh": "",
+   "abstract": "Background: High-altitude rescue operations expose Emergency Medical Services (EMS) teams to hypobaric hypoxia, which may impair cognition and team performance. However, its effect on the overall quality of prehospital emergency care remains unclear. We aimed to assess whether acute exposure to high altitude (3,450 m) is associated with reduced quality of simulated prehospital emergency medical care delivered by non-acclimatized EMS physicians. Methods : We conducted an assessor-blinded, randomized crossover simulation study in Switzerland between September 2024 and January 2025, in which 20 non-acclimatized EMS physicians managed simulated emergency scenarios under four conditions in randomized order: baseline at low altitude (540 m), acute exposure to high altitude (3,450 m), acute exposure to 3,450 m with supplemental oxygen at 4 L/min, and after 20 hours at 3,450 m. Video-recorded performances were independently assessed by three blinded experts using validated instruments for medical and non-technical performance. The primary outcome was a composite score comprising 50% medical and 50% non-technical skills. Seventeen participants completed all four scenarios and were included in the primary analysis. Results: Median [IQR] composite performance was 82% [76–83] at baseline, 74% [70–83] during acute exposure to 3,450 m, 82% [68–83] with supplemental oxygen, and 83% [77–86] after 20 hours at altitude. In generalized linear mixed modelling, overall composite performance did not differ signiﬁcantly across the four conditions (P=0.082). Performance during acute altitude exposure (C2) did not differ signiﬁcantly from baseline (C1) (-1%, 95% CI -5% to 3%; P=0.53). Supplemental oxygen (C3) did not improve performance compared with C2 (0%, 95% CI -4% to 4%; P=0.94), whereas p…",
+   "abstract_zh": "",
+   "journal": "Research Square",
+   "date": "",
+   "authors": "S. Straumann 等",
+   "tags": [
+    "EMS教育"
+   ],
+   "sources": [
+    "semanticscholar"
+   ],
+   "oa_pdf": "https://doi.org/10.1186/s13049-026-01721-2",
+   "url": "https://doi.org/10.21203/rs.3.rs-9268709/v1",
+   "translation": "",
+   "added": "2026-12-14"
   }
  ]
 }
