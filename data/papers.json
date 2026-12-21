@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "papers": [
   {
    "pmid": "",
@@ -70,6 +70,418 @@
    "added": "2026-12-14"
   },
   {
+   "pmid": "43205814",
+   "doi": "10.1016/j.resuscitation.2026.111439",
+   "pmcid": "",
+   "title": "Etiology-specific prognostic performance of rCAST for neurological outcomes in pediatric patients with post-cardiac arrest syndrome: a nationwide Japanese registry study.",
+   "title_zh": "",
+   "abstract": "To assess whether poor neurological outcome risk differs between cardiac and non-cardiac etiologies at the same revised post-Cardiac Arrest Syndrome for Therapeutic hypothermia (rCAST) score after pediatric out-of-hospital cardiac arrest (OHCA). We analyzed Japanese Association for Acute Medicine OHCA Registry data (2014-2022) for patients aged <18 years with return of spontaneous circulation and complete rCAST data. Poor neurological outcome was defined as Pediatric Cerebral Performance Category 3-6 at 30 and 90 days. Logistic regression assessed the association of etiology with outcome after adjustment for rCAST. Secondary analyses examined rCAST discrimination, model comparisons, and temporal performance (2014-2017 derivation; 2018-2022 validation). Among 356 patients, 96 had cardiac and 260 non-cardiac etiologies. Poor outcomes occurred in 308/356 (86.5%) at 30 days and 280/316 (88.6%) at 90 days. At the same rCAST score, non-cardiac etiology was associated with higher odds of poor outcome (30-day odds ratio, 11.57; 95% CI, 4.11-32.59; 90-day odds ratio, 17.12; 95% CI, 4.86-60.29). At rCAST 14, estimated 30-day risks were 71.9% for cardiac and 96.7% for non-cardiac arrest. rCAST AUCs were 0.918 and 0.925 at 30 and 90 days, respectively. Adding etiology improved model fit in exploratory analyses (both P<0.001), although calibration slopes did not consistently improve. Temporal assessment identified etiology-specific miscalibration. Non-cardiac etiology was associated with higher model-estimated risk of poor neurological outcome at the same rCAST score. Independent pediatric validation using early bedside etiologic assessment is needed.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-17",
+   "authors": "Minami S 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205814/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43205812",
+   "doi": "10.1016/j.resuscitation.2026.111441",
+   "pmcid": "",
+   "title": "When AED Data Change Clinical Management: Clinical Consequences and Cost Implications of Systematic AED data retrieval After Out-of-Hospital Cardiac Arrest.",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-17",
+   "authors": "Sarkisian L 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205812/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43206112",
+   "doi": "10.1136/ip-2026-046237",
+   "pmcid": "",
+   "title": "Pre-hospital care for neurotrauma in limited resource settings: the need to involve the local population and road users for better care and neurorehabilitation outcomes.",
+   "title_zh": "",
+   "abstract": "Neurotrauma is recognised as a critical public health problem that causes significant losses to the injured individuals, families and the entire community because of lifelong disability or death. Low- and middle-income countries disproportionately experience a high burden of injuries. Despite this, less priority is given to trauma prevention policies, the provision of ambulances and the training of local populations on what to do to help neurotrauma patients. BODY: This opinion piece emphasises the crucial need for low- and middle-income countries to educate and train the population on how to provide meaningful help to neurotrauma patients until their arrival at the referral hospitals. It highlights the importance of pre-hospital care in optimising care of neurotrauma patients and improving management and rehabilitation outcomes in three key areas: (1) creation of Community Support Trauma Teams that shall be trained to be trainers in basic pre-hospital intervention, (2) active involvement of the local population who usually constitute the first line of response to trauma patients, and (3) policy level, where states of low- and middle-income countries need to strengthen mass education of the population, pre-hospital trauma care and allocation of more funds for trauma prevention strategies and pre-hospital care. There is a need for low- and middle-income countries to address pre-hospital trauma care differently by adopting strategies that reflect their context rather than rely fully on prescriptions applicable for high-income countries. There should be the creation of community support trauma teams and education and training for the active involvement of the local populations in the provision of pre-hospital care. Governments of low- and middle-income countries need to st…",
+   "abstract_zh": "",
+   "journal": "Inj Prev",
+   "date": "2026-12-17",
+   "authors": "Buh FC 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43206112/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43205638",
+   "doi": "10.1016/j.jpedsurg.2026.163645",
+   "pmcid": "",
+   "title": "Assessing the state of Prehospital Transport for Pediatric Major Traumas.",
+   "title_zh": "",
+   "abstract": "Prehospital transport within 30 minutes is associated with lower mortality in pediatric trauma patients. The purpose of this study was to assess the transport efficacy for the most severe patients and identify correlates of delay. Pediatric major trauma patients (age 1-18 years, injury severity score ≥ 16) in the Trauma Quality Improvement Program Public Use Files (2020-2023) were identified. Three high-acuity cohorts were defined: severe traumatic brain injury (TBI; Glasgow Coma Scale 3-8), firearm injuries, and penetrating trauma. Scene transports with valid times were analyzed. Among intervention recipients, transport time was modeled on trauma type at matched physiology. Of 63,233 pediatric major traumas, 21,828 were scene transports; 11,729 were interfacility transfers (median 282 minutes). Of scene transports, 22.8% of severe TBI (95% CI 21.8-23.9), 40.4% with firearm injuries (95% CI 38.8-41.9), and 39.7% with penetrating trauma (95% CI 38.2-41.2) were transported within 30 minutes. Intervention needs remained near stable across time strata, and delayed transports more often had tachycardia with preserved pressure. Transport times >60 minutes were associated with helicopter transport (OR 20.78, 95% CI 15.13-28.54). Compared to penetrative trauma, blunt trauma carried 4.4-fold adjusted odds of transport exceeding 60 minutes at matched physiology. Fewer than half of the most severely injured children reach a trauma center within 30 minutes, and only one in three do so after a transfer (averaging five hours). Delays are most often structural. Transport delays were more exaggerated in children with blunt injuries. Further studies are needed to identify issues in pediatric trauma triage. Retrospective large database cohort analysis. III.",
+   "abstract_zh": "",
+   "journal": "J Pediatr Surg",
+   "date": "2026-12-17",
+   "authors": "Dhiantravan S 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205638/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43196846",
+   "doi": "10.1080/10903127.2026.2741267",
+   "pmcid": "",
+   "title": "Prehospital Airway Control Trial (PACT): Design and Methods.",
+   "title_zh": "",
+   "abstract": "Endotracheal intubation (ETI) is the standard in prehospital airway management, yet it is prone to error. Alternatively, supraglottic airways (SGA) are easier to train, faster, and support adequate ventilation and oxygenation. This article describes a recently completed clinical trial protocol that compared standard strategies of invasive airway management to an SGA-first strategy in prehospital trauma patients. The Prehospital Airway Control Trial (PACT) was a prospective, open-label, stepped wedge trial of prehospital airway management in adult (≥15 years) trauma patients. We enrolled patients at 12 sites and 24 emergency medical services (EMS) agencies, divided into six steps over seven study periods. The sites were part of the Linking Investigations in Trauma and Emergency Services Network, a consortium of trauma centers that conducts prospective, multicenter, intervention and outcomes research relevant to the Department of Defense. The PACT trial used a stepped wedge study design in which all participating EMS agencies transitioned from their standard airway management strategy to the intervention arm, SGA-first strategy, with some agencies applying the intervention before others. The primary outcome was 24-hour survival among trauma patients with need for an invasive airway. Secondary outcomes included survival to hospital discharge, length of stay, airway management performance, need for rescue airway, and adverse events (pneumonia, acute respiratory distress syndrome, hypotension, hypoxia, superoxia, hypo- and hypercarbia). The PACT trial has implications for civilian and military trauma airway management. Demonstration of improved survival with either strategy would guide policies and resources to help reduce potentially preventable deaths from trauma.",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-16",
+   "authors": "Guyette FX 等",
+   "tags": [
+    "氣道"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196846/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43198780",
+   "doi": "10.1016/j.jjcc.2026.12.004",
+   "pmcid": "",
+   "title": "Potassium disorders after extracorporeal cardiopulmonary resuscitation for out-of-hospital cardiac Arrest.",
+   "title_zh": "",
+   "abstract": "Potassium disorders frequently occur in intensive care unit (ICU) patients. However, evidence on potassium disorders in patients undergoing extracorporeal cardiopulmonary resuscitation (ECPR) for out-of-hospital cardiac arrest (OHCA) remains scarce. This study investigated associations of potassium disorders and trajectory with clinical outcomes in patients receiving ECPR for OHCA. We performed a secondary analysis of the retrospective multicenter SAVE-J II study, which included patients receiving ECPR for OHCA (2013-2018). Adult ICU patients were included. Hyperkalemia and hypokalemia were defined as serum potassium levels of ≥5.0 and < 3.5 mmol/L, respectively. In-hospital mortality was the primary outcome, whereas an unfavorable neurological outcome (cerebral performance category scores, 3-5) at discharge constituted the secondary outcome. To assess associations between potassium disorders and outcomes, multivariable logistic regression analysis with a generalized estimating equation was performed. Heatmap analysis examined the association between post-ICU potassium trajectory and in-hospital mortality. The mean serum potassium level during ICU stay was calculated from values measured on days 2, 3, and 4. Of the 1215 patients, 559 (46.0%), 369 (30.4%), and 190 (15.6%) developed potassium disorders, hypokalemia, and hyperkalemia on ICU admission, respectively. Multivariable analysis revealed that hyperkalemia on ICU admission was significantly associated with in-hospital mortality [odds ratio (OR), 2.31; 95% confidence interval (CI), 1.66-3.23; p < 0.001] and unfavorable neurological outcomes (OR, 2.08; 95% CI, 1.21-3.55; p = 0.008) compared with normokalemia. Heatmap analysis demonstrated that mortality risk was lower when mean potassium levels were within the 3.5-4.…",
+   "abstract_zh": "",
+   "journal": "J Cardiol",
+   "date": "2026-12-16",
+   "authors": "Taira T 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198780/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43197151",
+   "doi": "10.3390/jcm10235573",
+   "pmcid": "8085036",
+   "title": "Influence of intravenous and intraosseous anatomical insertion site on patient outcomes in out-of-hospital cardiac arrest.",
+   "title_zh": "",
+   "abstract": "Several studies have compared intravenous(IV) and intraosseous(IO) routes for medication delivery during out-of-hospital arrest(OHCA), yet few have considered the influence of anatomical insertion site. Of those that have, most only examined differences in IO sites and treated diverse IV sites with clinical equipoise, rendering the influence of anatomical site on OHCA outcomes inconclusive. To evaluate the influence of IV/IO anatomical insertion sites on return of spontaneous circulation(ROSC) and survival to hospital admission(SHA). We conducted a retrospective analysis of adults with non-traumatic OHCA using the 2022-2023 ESO Data Collaborative Annual Research datasets. Logistic regression was used to determine the influence of epinephrine delivery route and site (IV-antecubital[IV-AC]; IV-hand/wrist[IV-HW]; IV-external jugular[IV-EJ]; IV-foot/leg[IV-FL]; IO-femoral[IO-FEM]; IO-distal tibia[IO-DT]; IO-proximal tibia[IO-PT]; IO-humeral[IO-HUM]) on ROSC and SHA. Data were available for 72,847 patients, of which cardiac etiology was present in 82.4%. An initial shockable rhythm was present in 19.0%, while 44.2% had witnessed arrests, 25.6% received bystander CPR, and 29.3% attained ROSC. Compared to patients with epinephrine delivered via IV-AC, there was no difference in the likelihood of ROSC among patients receiving epinephrine via IV-HW (OR = 1.078, p = 0.14) or IV-EJ (OR = 0.994, p = 0.928) routes. In contrast, ROSC was less likely when the first epinephrine dose was delivered via IV-FL (OR = 0.568, p = 0.011), IO-DT (OR = 0.616, p < 0.001), IO-PT (OR = 0.700, p < 0.001), IO-FEM (OR = 0.652, p < 0.001), IO-HUM (OR = 0.752, p < 0.001) routes. Similar results were found for the SHA outcome. These data suggest an association exists between ROSC and SHA with the route (…",
+   "abstract_zh": "",
+   "journal": "Ir J Med Sci",
+   "date": "2026-12-16",
+   "authors": "Hubble MW 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/8085036/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197151/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43191854",
+   "doi": "10.1080/10903127.2026.2780112",
+   "pmcid": "",
+   "title": "Prehospital Tourniquets in Civilian Trauma Care: Ten Years of Experience from the Central Denmark Region, a Scandinavian EMS System.",
+   "title_zh": "",
+   "abstract": "To describe civilian prehospital tourniquet (PHTQ) use in the Central Denmark Region and explore differences in patient characteristics, subsequent management, and outcomes according to the initial applier. This observational retrospective regional cohort study included patients with documented PHTQ application for extremity haemorrhage between April 1, 2015, and November 30, 2024. Cases were identified through searches of prehospital records and confirmed by manual review of prehospital and hospital records, including applications removed or converted before hospital arrival. Patient characteristics, bleeding control, subsequent management, interventions, complications, and survival were compared across emergency medical services (EMS), police, and layperson groups. Comparisons were exploratory and unadjusted. Among 211 patients, initial PHTQs were applied by EMS in 111 (52.6%), police in 44 (20.9%), and laypeople in 56 (26.5%). Police applications more often involved violence, whereas layperson applications predominantly involved accidents. Self-harm accounted for 38 cases (18.0%) and non-traumatic bleeding for eight (3.8%). Initial bleeding control was documented in 91.0%, 95.5%, and 75.0% of EMS, police, and layperson applications, respectively (p = 0.004). The corresponding proportions undergoing prehospital loosening were 18.3%, 39.5%, and 53.6% (p < 0.001), and conversion or replacement occurred in 0.0%, 4.5%, and 39.3% (p < 0.001). Bleeding control after all tourniquet (TQ) interventions was recorded in 79.3%, 68.2%, and 83.9%, respectively (p = 0.16). Median TQ duration was 55, 40, and 29 minutes, respectively (p = 0.008). Subsequent treatment and resource use differed across groups. Two nerve injuries were considered potentially related to TQ use. Thirty-day s…",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-15",
+   "authors": "Forslund Hoberg von Benzon K 等",
+   "tags": [
+    "止血帶",
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191854/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43192622",
+   "doi": "10.1016/j.resuscitation.2026.111432",
+   "pmcid": "",
+   "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
+   "title_zh": "",
+   "abstract": "Microbiologically confirmed infectious complications in the intensive care unit (ICU) after cardiac arrest and temperature management are incompletely characterized. The targeted hypothermia versus targeted normothermia after out-of-hospital cardiac arrest trial (TTM2) provides an opportunity to describe these infections in a large international cohort. This study aimed to describe the microbiological etiology and temporal patterns of sepsis and pneumonia in out-of-hospital cardiac arrest (OHCA) patients. This was a post hoc analysis of the TTM2 trial randomizing OHCA patients to hypothermia at 33°C or to normothermia with early treatment of fever (defined as ≥ 37.8°C). Criteria for defining severe infectious complications were established prior to the trial, and microbiological samples were obtained at discretion of the treating physician at each site. Microbiology results were reviewed to assess clinical significance. Of 1,861 patients, 182 patients (10%) were diagnosed with sepsis or septic shock, and 652 patients (35%) were diagnosed with pneumonia. Among 182 patients with sepsis or septic shock, 76 (42%) had at least one clinically relevant pathogen in blood cultures. Of the 652 patients with diagnosed pneumonia, 412 (63%) had a confirmed pathogen with clinical relevance in lower respiratory cultures. Staphylococcus aureus was the most frequently identified pathogen, while Gram-negative bacteria were most common overall among positive cultures. In this large post hoc analysis of OHCA patients, infectious complications were common, with substantial microbiological heterogeneity. Staphylococcus aureus was the most prevalent pathogen while Gram-negative bacteria were most common among positive cultures. These findings may inform empirical antimicrobial strategies.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-15",
+   "authors": "Rahim R 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43192621",
+   "doi": "10.1016/j.resuscitation.2026.111431",
+   "pmcid": "",
+   "title": "Start of resuscitation before arrival of the emergency medical services (EMS) system determines survival after out-of-hospital cardiac arrest (OHCA): Cohort analysis of bystander and first responder CPR from the German Resuscitation Registry.",
+   "title_zh": "",
+   "abstract": "",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-15",
+   "authors": "Harding U 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192621/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43192623",
+   "doi": "10.1016/j.resuscitation.2026.111429",
+   "pmcid": "",
+   "title": "Cardiac Arrest and Acute Circulatory Collapse in Patients Supported With Durable Left Ventricular Assist Devices: Insights From the FDA MAUDE Database.",
+   "title_zh": "",
+   "abstract": "To characterise reports of cardiac arrest and acute circulatory collapse in recipients of durable left ventricular assist devices, focusing on pump status at the event. We retrospectively analysed all 114,604 reports in the United States Food and Drug Administration Manufacturer and User Facility Device Experience database for the HeartMate 3 (2017-2026) and the HeartWare ventricular assist device (2012-2026). The principal measure, a power-related pump stop, was defined by a deterministic rule combining device problem codes and narrative terms; other variables were abstracted by a large language model. Two authors reviewed 200 reports (rule positive predictive value 85%, sensitivity 44%). Overall, 2,429 reports described cardiac arrest, acute collapse or a patient found deceased; 81.6% had a documented fatal outcome and 47.0% occurred out of hospital. Excluding 105 reports of collapse after planned withdrawal of support or deliberate interruption, the rule identified a power-related pump stop in 577 of 2,324 reports (24.8%; 22.1% of linked events; 20.3% of cardiac-arrest reports), and in 36.3% of out-of-hospital versus 12.2% of in-hospital reports. Among 691 stops identified by the language model, most involved disconnection of the driveline or power sources (63.4%) or battery depletion (25.0%); as abstracted by the model, the stop was stated to precede the collapse in 170, and recovery after pump restart was documented in 134. In these reports, a power-related pump stop was documented in about one in four. The findings are consistent with current guidance to check pump function and power at the outset of resuscitation.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-15",
+   "authors": "Haskiah F 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192623/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43191862",
+   "doi": "10.1080/10903127.2026.2759768",
+   "pmcid": "",
+   "title": "Agency-level analgesia practices are associated with pain relief following injury: an ecological analysis.",
+   "title_zh": "",
+   "abstract": "Pain management is a core component of prehospital trauma care, yet oligoanalgesia is common and substantial variability in the achievement of pain relief exists between EMS agencies. The agency-level factors associated with clinically significant pain relief remain poorly understood. We aimed to evaluate the association between agency-level delivery of pharmacologic and non-pharmacologic analgesia and the proportion of injured patients with severe pain who achieved clinically significant pain relief in the prehospital setting. We performed an observational study and retrospective ecological analysis using the 2024 ESO Data Collaborative research dataset. We included trauma patients encountered during 9-1-1 responses who had an initial pain severity score >7/10 and were transported by EMS. We defined clinically significant pain relief as a reduction of >2 points on a 0-10 numeric rating scale. To estimate the association between agency-level delivery of pharmacologic and non-pharmacologic analgesia and the proportion of patients achieving clinically significant pain relief, we fit generalized linear models adjusted for patient, encounter, and agency-level characteristics. The primary analysis included 2,071 EMS agencies. The median agency-level proportion of patients who achieved clinically significant pain relief was 34% (IQR 19-50%). Each 10% increase in pharmacologic and non-pharmacologic analgesia administration was associated with absolute increases in clinically significant pain relief of 6.6% (95% CI 5.5-7.8) and 11.8% (95% CI 9.7-12.9), respectively. Findings were consistent in analyses restricted to patients with at least two documented pain severity scores. Opioids were administered more often than any other pharmacologic treatment and splinting was performed …",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-15",
+   "authors": "Smida T 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191862/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43188713",
+   "doi": "10.1111/trf.70503",
+   "pmcid": "",
+   "title": "Establishment and preliminary results of a German registry for prehospital transfusions.",
+   "title_zh": "",
+   "abstract": "Exsanguination from trauma is a common cause of death. To minimize the sequelae of profound hemorrhagic shock, treatment should be started as early as possible, that is, in the prehospital phase. In addition to hemorrhage control, the prehospital administration of blood products appears to be beneficial in this cohort of patients, but the evidence remains controversial. International data are not directly transferable to the German physician-based EMS system. To create a larger database and provide deeper insights, an independent prehospital blood registry was established under the umbrella of the Federal Association of German Emergency Physician Working Groups. We describe the German prehospital transfusion system, the development of the registry and present preliminary results of German prehospital transfusion practice. The development of the BiNA-Registry and its core dataset was successfully established. Patients receiving prehospital transfusion in Germany are predominantly male, and the predominant mechanism of injury is blunt trauma. Prehospital transfusion is still rare, and the transfused patients present with a high injury severity. We observed a trend toward lower mortality in transfused trauma patients compared with patients from different trauma registries. The registry and the data collected from independent providers of blood products in the out-of-hospital setting are intended to lay the foundation for an evidence-based use of blood products in German EMS and to improve treatment and outcomes for emergency patients.",
+   "abstract_zh": "",
+   "journal": "Transfusion",
+   "date": "2026-12-14",
+   "authors": "Rudolph M 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188713/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43186479",
+   "doi": "10.1016/j.jacadv.2026.103644",
+   "pmcid": "",
+   "title": "Characteristics and Outcomes of Noncardiac Arrest Patients With Community First Responder Activation.",
+   "title_zh": "",
+   "abstract": "Community first responder (CFR) systems engage volunteers in out-of-hospital cardiac arrest (OHCA) resuscitation and are manually activated by call takers when OHCA is suspected. OHCA recognition is challenging, and CFRs may be alerted to patients not in OHCA. We aimed to describe the characteristics of CFR alerts for non-OHCA, the diagnoses of non-OHCA patients, and the psychological distress among CFRs activated to non-OHCA patients. This nationwide register-based study included CFR alerts in Denmark from September 2017-December 2023. CFR alerts involving OHCA were identified via the Danish Cardiac Arrest Registry, and non-OHCA diagnoses were obtained using International Classification of Diseases-10 codes. We analyzed age, 30-day mortality for non-OHCA diagnoses, and CFRs' psychological distress. Among 14,675 CFR alerts, 8,912 (60.7%) involved OHCAs, 2,187 (14.9%) involved patients declared irreversibly dead, and 3,576 (24.4%) involved non-OHCAs. Non-OHCA patients were younger and more often female (P < 0.001). Of the 3,576 non-OHCAs, 3,079 were admitted to the hospital and diagnosed most commonly with syncope (n = 567, 18.4%), unspecified diseases (n = 449, 14.6%), and heart diseases (n = 223, 7.2%). Highest 30-day mortality was among patients with aortic aneurisms (80.0% [95% CIs: 64.3%-95.7%]) and lowest among those with syncope (2.4% [95% CI: 1.1%-3.6%]). CFRs attending OHCA reported severe distress more often than those attending non-OHCA (2.3% [95% CI: 2.1%-2.5%] vs 1.5% [95% CI: 1.2%-1.7%]; P < 0.001). Of the suspected OHCAs with CFR system activation, 24.4% involved non-OHCAs. CFRs attending OHCAs reported higher psychological distress compared to non-OHCA. This highlights the need for early CFR activation, alert cancellation options, and defusing strategies.",
+   "abstract_zh": "",
+   "journal": "JACC Adv",
+   "date": "2026-12-14",
+   "authors": "Shahriari P 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186479/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43185910",
+   "doi": "10.1016/j.resplu.2022.100341",
+   "pmcid": "PMC9747697",
+   "title": "The Real-World Effects of Apps for Alerting Volunteer Responders in Out-of-Hospital Cardiac Arrest: Scoping Review.",
+   "title_zh": "",
+   "abstract": "Out-of-hospital cardiac arrest (OHCA) is a time-critical medical emergency where early intervention is crucial for survival. App-based alerting systems that inform nearby volunteer responders may reduce the time to initiation of cardiopulmonary resuscitation (CPR). Although previous reviews have addressed broader bystander alert technologies, an up-to-date scoping review focusing on the real-world effectiveness of app-based alerting systems for volunteer responders is currently lacking. This scoping review seeks to offer a thorough overview of evidence regarding the real-world impact of volunteer responder alerting systems using smartphones on response procedures, resuscitation efforts, consequences for volunteer responders, and clinical outcomes of patients with OHCA. Following PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines, we performed a systematic search in the databases Embase, PubMed, Scopus, and Web of Science on February 1, 2026. Eligible studies were full-text primary investigations published in English on smartphone apps for alerting volunteer responders in OHCA. Simulation studies, secondary literature, conference abstracts, and studies lacking sufficient data were excluded. Three reviewers independently screened titles and abstracts against predefined eligibility criteria based on population, concept, and context (PCC). Full-text eligibility was initially assessed by 1 reviewer; all excluded studies and a random sample of included studies were subsequently checked by a second reviewer. Data were charted by a single reviewer using a predefined extraction framework and synthesized in 4 thematic outcome clusters: response processes and early intervention, bystander interventions, clinical…",
+   "abstract_zh": "",
+   "journal": "JMIR Cardio",
+   "date": "2026-12-14",
+   "authors": "Gerdes R 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9747697/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43185910/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43216325",
+   "doi": "10.1016/j.ajem.2026.12.019",
+   "pmcid": "",
+   "title": "Emergency medicine pharmacist impact on cardiac arrest in the emergency department.",
+   "title_zh": "",
+   "abstract": "Cardiac arrest is a high-acuity event requiring rapid and precise execution of American Heart Association (AHA) Advanced Cardiovascular Life Support (ACLS) algorithms. Pharmacists proactively provide treatment recommendations, dosing, medication preparation, and keep timing during resuscitations. This study evaluates ACLS algorithm compliance for emergency department (ED) patients in cardiac arrest prior to presentation [out-of-hospital cardiac arrest, OHCA] or occurring in the ED [in-hospital cardiac arrest, IHCA] when an emergency medicine (EM) pharmacist is present compared to not present on the resuscitation team. Retrospective, observational, study of adult ED patients with OHCA or IHCA between July 2023-2025. Primary outcome was ACLS medication compliance based on algorithm-appropriate epinephrine and antiarrhythmic medication doses and timing. Secondary outcomes were occurrence of sodium bicarbonate, calcium, or thrombolytic administration, rhythm checks, defibrillation timing/energy, length of chest compression pauses, return of spontaneous circulation (ROSC) rates, post-ROSC care, and in-hospital mortality. Results are presented descriptively, and comparisons made using Wilcoxon Rank Sum or Fisher's Exact Test, as appropriate. 72 patients were included; 62 with a pharmacist present and 10 without. Compliance with ACLS medication management was significantly higher with a pharmacist present, 77% vs. 40%, p = 0.02. There were numeric improvements in less calcium use, appropriate rhythm/pulse checks, length of chest compressions pauses <10 s, and post-ROSC vasopressor and sedation initiation, when indicated, favoring a pharmacist present; statistically significant differences were not shown, possibly due to small sample size. ACLS algorithm medication compliance w…",
+   "abstract_zh": "",
+   "journal": "Am J Emerg Med",
+   "date": "2026-12-12",
+   "authors": "Bill AA 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216325/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43198415",
+   "doi": "10.1016/j.injury.2026.113996",
+   "pmcid": "",
+   "title": "Discriminative performance of predictors for mortality in severe traumatic brain injury: A multicenter Dutch cohort study.",
+   "title_zh": "",
+   "abstract": "Accurate early prognostication following severe traumatic brain injury (TBI) remains a major clinical challenge. Multiple prognostic scores have been developed to guide clinical decision-making and risk stratification, but direct comparisons between models in a single, well-characterised cohort are limited. We compared 14 established prognostic scores and models using the Dutch multicentre BRAIN-PROTECT cohort. Patients with an initial Glasgow Coma Scale (GCS) score > 8, prehospital cardiopulmonary resuscitation, or referral to centres without complete outcome ascertainment were excluded. The primary and secondary outcomes were 24-hour and 30-day all-cause mortality, respectively. Discrimination was assessed using the area under the receiver operating characteristic curve (AUC). Pairwise comparisons were performed using the DeLong test among patients with both scores and the corresponding outcome available, with Holm-Bonferroni adjustment for multiple testing. Of 2589 patients, 1817 met the inclusion criteria, and 1704 had known mortality outcomes. Mortality was 16.0% at 24 h and 32.8% at 30 days. Model-specific AUCs ranged from 0.571 (RTS) to 0.854 (IMPACT) for 24-hour mortality and from 0.533 (RTS) to 0.907 (IMPACT) for 30-day mortality. IMPACT, Rotterdam CT, MOST, and Helsinki CT demonstrated relatively high discrimination for 24-hour mortality, whereas IMPACT, CRASH, MOST, and Rotterdam CT had the highest AUCs for 30-day mortality. Discriminative performance varied considerably across prognostic instruments. Although multivariable and CT-based models generally demonstrated higher AUCs than traditional trauma scores, differences in predictor availability and analytic populations limit definitive model rankings. Simpler clinical scores, particularly GCS-P, retained me…",
+   "abstract_zh": "",
+   "journal": "Injury",
+   "date": "2026-12-12",
+   "authors": "Ryalino C 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198415/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43217033",
+   "doi": "10.1155/2020/1965231",
+   "pmcid": "PMC4850640",
+   "title": "Traumatic brain injury treatment outcomes and associated factors among adult patients in public hospitals of Addis Ababa, Ethiopia.",
+   "title_zh": "",
+   "abstract": "Traumatic brain injury (TBI) is an acquired disruption of brain function due to external force and is a leading cause of death and disability worldwide, particularly in low- and middle-income countries. In Ethiopia, TBI remains a neglected public health problem and a leading cause of emergency admission and in-hospital mortality, yet evidence on adult treatment outcomes and prognostic factors remains scarce and inconsistent. This study assessed treatment outcomes of traumatic brain injury and associated factors among adults admitted to public hospitals in Addis Ababa, Ethiopia. A retrospective, institution-based observational study was conducted among adult TBI patients admitted to four public hospitals in Addis Ababa between January and December 2022, with chart abstraction performed from April to May 2023. Of 375 systematically sampled charts, 368 (98.1%) had complete data and were included in the analysis. Data were collected using a pretested chart-review checklist, entered into EpiData version 4.6, and analyzed using SPSS version 26. Variables with p ≤ 0.20 in bivariate analysis were entered into a multivariable logistic regression model; an adjusted odds ratio (AOR) with 95% CI and p < 0.05 was considered statistically significant. In-hospital mortality from TBI was 14.1% (95% CI: 10.5-17.7%), and 11.7% of patients were discharged with disability. Factors significantly associated with death were extra-cranial injury (AOR 7.25, 95% CI 2.06-25.55), in-hospital complications (AOR 4.90, 95% CI 1.34-17.88), severe TBI with Glasgow Coma Scale (GCS) <9 (AOR 6.31, 95% CI 1.72-23.18), low hematocrit <35% (AOR 9.60, 95% CI 2.50-36.82), and absence of pre-hospital care (AOR 19.09, 95% CI 4.41-28.76). In-hospital mortality from TBI remains a substantial public health problem …",
+   "abstract_zh": "",
+   "journal": "Afr J Emerg Med",
+   "date": "2026-12-11",
+   "authors": "Yitbarek TA 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850640/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217033/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
    "pmid": "43167601",
    "doi": "10.1161/cir.0000000000001128",
    "pmcid": "PMC11345691",
@@ -110,7 +522,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2352556826002730/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43166672/",
    "translation": "",
    "added": "2026-12-14"
@@ -157,7 +569,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1016/j.resuscitation.2026.111426",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43160290/",
    "translation": "",
    "added": "2026-12-14"
@@ -222,7 +634,8 @@
     "止血帶"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "europepmc"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43147289/",
@@ -293,7 +706,7 @@
    "sources": [
     "pubmed"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10903127.2026.2765890?needAccess=true",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
    "translation": "",
    "added": "2026-12-14"
@@ -322,6 +735,29 @@
    "added": "2026-12-07"
   },
   {
+   "pmid": "43199300",
+   "doi": "10.1016/j.ajem.2026.11.041",
+   "pmcid": "",
+   "title": "The association between out-of-hospital drug-assisted airway management approach and peri-intubation hypoxemia or hypotension.",
+   "title_zh": "",
+   "abstract": "Rapid sequence intubation (RSI) is associated with improved intubation first pass success (FPS) compared to sedation-assisted intubation (SAI). Although the relationship between RSI and peri-intubation adverse events is well studied in emergency department and critical care settings, comparable prehospital evidence remains limited. We evaluated the association between RSI or SAI and new or worsening peri-intubation hypoxemia or hypotension in prehospital patients. We performed a retrospective cohort study using the 2025 ESO Data Collaborative. Adults (≥18 years) undergoing drug-assisted airway management (DAAM) during a 911 response, excluding cardiac arrest, were classified as RSI or SAI based on medications administered before the initial intubation attempt. Outcomes were new or worsening peri-intubation hypoxemia or hypotension. Mixed-effects Poisson regression estimated adjusted risk ratios (aRRs). Bayesian analyses were performed to provide additional clinical insights. Among the 10,571 patients from 410 EMS agencies, RSI was used in 80.5% and SAI in 19.5%. First-pass success was higher with RSI (85.8% vs 70.5%; absolute difference 15.3%, 95% CI 13.2%-17.4%). RSI was not associated with new or worsening hypoxemia (15.8% vs. 18.2%; adjusted RR 0.93, 95% CI 0.79-1.09) or new or worsening hypotension (12.5% vs. 14.1%; adjusted RR 1.01, 95% CI 0.86-1.20). Bayesian analyses were consistent with these results across optimistic, neutral, and pessimistic priors. Approximately half of the posterior probability lay within the prespecified region of practical equivalence for both new/worsening hypoxemia (52-56%) and new/worsening hypotension (48-51%). A minority of probability mass suggested slightly lower hypoxemia (35%) and slightly more hypotension (40%) with RSI than SAI.…",
+   "abstract_zh": "",
+   "journal": "Am J Emerg Med",
+   "date": "2026-12-05",
+   "authors": "Meyer AC 等",
+   "tags": [
+    "氣道"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199300/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
    "pmid": "43137349",
    "doi": "10.1002/hpm.70168",
    "pmcid": "",
@@ -342,6 +778,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43137349/",
    "translation": "",
    "added": "2026-12-07"
+  },
+  {
+   "pmid": "43213970",
+   "doi": "10.1016/j.afjem.2022.12.003",
+   "pmcid": "PMC10542602",
+   "title": "Changes in self-rated first-aid competence, legal awareness and rescue willingness after a \"first witness\" public elective among non-medical undergraduates: a two-semester matched pre-post study.",
+   "title_zh": "",
+   "abstract": "Bystander first aid is a critical determinant of survival after out-of-hospital cardiac arrest, yet first-aid competence in China remains low. Universities are scalable settings for first-aid training, but few studies have used matched pre-post designs across consecutive semesters or examined post-training psychological responses. Non-medical undergraduates completed pre- and post-course questionnaires in the 2025 and 2026 spring semesters. Of 120 pre-course and 114 post-course respondents, 91 (75.8%) matched on mobile-phone number formed the analytic sample. Paired Wilcoxon signed-rank tests with Bonferroni-Holm correction were the primary analyses; a mixed-effects sensitivity analysis was conducted and yielded consistent with the primary analysis (time effect: B = 0.964, 95% CI 0.853-1.075, p < 0.001). Pre-course self-confidence was lowest for AED use (2.67/5). Post-course mastery exceeded 3.5/5 for five of six skills. In the 91 matched pairs (analyzed by semester), all four paired self-ratings improved significantly (Wilcoxon p < 0.01; rank-biserial r = 0.51-0.87); because pre-course items measured confidence and post-course items measured mastery, these are interpreted as changes in harmonized perceived-capability ratings rather than measurement-invariant skill change. 96.5% reported positive attitude change, 97.4% would take active rescue action and course satisfaction was 96.5%. In independent pre-course (N = 120) and post-course (N = 114) samples, \"high psychological pressure\" was reported by 65.0% and 76.3% of respondents and skill-related concerns by 95.0% and 67.5%; these between-sample differences are descriptive, hypothesis-generating observations, not paired within-subject changes. Enrollment was associated with large improvements in harmonized self-ratings…",
+   "abstract_zh": "",
+   "journal": "Front Public Health",
+   "date": "2026-12-04",
+   "authors": "Wu J 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10542602/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213970/",
+   "translation": "",
+   "added": "2026-12-21"
   },
   {
    "pmid": "43134917",
@@ -712,6 +1170,53 @@
    "added": "2026-12-07"
   },
   {
+   "pmid": "43195771",
+   "doi": "10.1002/adhm.201200192",
+   "pmcid": "PMC3735446",
+   "title": "Advances in junctional hemorrhage control methods.",
+   "title_zh": "",
+   "abstract": "Uncontrolled major hemorrhage is the leading cause of preventable death in trauma. Major bleeding from junctional injuries-such as the groin, neck and axilla-and known as a critical subset of non-compressible torso hemorrhage (NCTH), has seen no mortality improvement over the past two decades. This review systematically searched Web of Science and PubMed for clinical studies, animal experiments and case reports on junctional hemostatic devices (Abdominal Aortic and Junctional Tourniquet (AAJT), Junctional Emergency Treatment Tool (JETT), Combat Ready Clamp (CRoC), SAM Junctional Tourniquet (SJT), etc), endovascular occlusion (resuscitative endovascular balloon occlusion of the aorta; REBOA) and adjunctive hemostatic materials. Different types of junctional tourniquets have distinct advantages and limitations, with variable success rates in training and real-world practice. As an endovascular technique, REBOA directly controls aortic flow and demonstrates unique advantages in managing NCTH, but its invasive nature and technical demands limit its prehospital utility. Adjunctive hemostatic materials can supplement these devices. Owing to anatomical complexity, ischemic injury and high technical demands, junctional hemorrhage control remains a persistent challenge, and no universal solution exists-scenario-specific selection is critical. Future directions include AI-assisted automated, prewearable self-aid tourniquets and novel adjunctive materials, with interdisciplinary collaboration prioritized to develop safer, more efficient and user-friendly solutions.",
+   "abstract_zh": "",
+   "journal": "Trauma Surg Acute Care Open",
+   "date": "2026-11-30",
+   "authors": "Zheng A 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3735446/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195771/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43195749",
+   "doi": "10.1186/s44263-025-00158-6",
+   "pmcid": "PMC12046908",
+   "title": "Transforming trauma care in India: 10 transferable lessons for trauma system development in low- and middle-income settings.",
+   "title_zh": "",
+   "abstract": "India bears a disproportionate share of the global injury burden, yet its trauma systems remain uneven and its data incomplete. Drawing on 16 years of collaborative work, and on the personal loss that began it, this perspective distils 10 transferable lessons in trauma system development, delivered as the 6th Distinguished National Oration in Trauma, India. The lessons span the chain of survival: injury prevention through structured road-safety corridors, bystander hemorrhage control, prehospital and aeromedical retrieval, standardized education embedded at the student level, and sustainable, mentorship-driven capacity-building. Each is grounded in real-world implementation within a resource-limited and data-limited environment, and each is framed for transferability beyond India to other low- and middle-income settings. The paper also confronts the challenges of workforce variability, rural access, funding, and heterogeneity across states, and closes with forward priorities, national registry development, scalable training, prehospital expansion, and governance frameworks to guide the next phase.",
+   "abstract_zh": "",
+   "journal": "Trauma Surg Acute Care Open",
+   "date": "2026-11-30",
+   "authors": "Narayan M",
+   "tags": [
+    "止血帶",
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12046908/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195749/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
    "pmid": "43106161",
    "doi": "10.1177/00031348261513502",
    "pmcid": "",
@@ -1007,6 +1512,50 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43168935/",
    "translation": "",
    "added": "2026-12-14"
+  },
+  {
+   "pmid": "43214693",
+   "doi": "10.1016/j.resplu.2026.101571",
+   "pmcid": "PMC11150895",
+   "title": "Impact of the COVID-19 pandemic on outcomes in out-of-hospital cardiac arrest with an initial shockable rhythm and extracorporeal cardiopulmonary resuscitation practice in Osaka.",
+   "title_zh": "",
+   "abstract": "The Coronavirus disease 2019 (COVID-19) pandemic has had a significant impact on clinical practices for out-of-hospital cardiac arrest (OHCA) patients. Although the practice of extracorporeal cardiopulmonary resuscitation (ECPR), which requires specialized equipment and resources, may have been affected during the COVID-19 pandemic, the evidence remains limited. This study aimed to evaluate the potential impact of COVID-19 on ECPR practice and patient outcomes in Osaka, Japan. This was a post hoc analysis of the Osaka CRITICAL database. We defined the period before 1 April 2020 as the pre-pandemic period and the period on and after 1 April 2020 as the post-pandemic period. We evaluated level change at 1 April 2020, and the trend change between the two periods using regression discontinuity design (RDD) analysis. From 1 January 2017 to 31 December 2022, 977 patients were included in the analysis. The median [IQR] age was 61 [50-68] years, and 847 (87%) were men. The level change in 30-day neurologically favourable survival was significantly lower (RR: 0.66 [95% CI: 0.44-0.99]), whereas the trend change was 1.01 [95% CI: 0.99-1.03]. In contrast, the proportion of patients treated with ECMO did not change significantly. The RR for level change was 0.83 [95% CI: 0.62-1.12] and RR for trend change was 1.01 [95% CI: 0.99-1.02]. The COVID-19 period was associated with a decrease in 30-day neurologically favourable survival. However, the proportion of patients treated with ECMO did not change between the pre- and post- pandemic periods.",
+   "abstract_zh": "",
+   "journal": "Resusc Plus",
+   "date": "2026-11-26",
+   "authors": "Hamai Y 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11150895/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214693/",
+   "translation": "",
+   "added": "2026-12-21"
+  },
+  {
+   "pmid": "43182538",
+   "doi": "10.1016/j.resplu.2026.101570",
+   "pmcid": "PMC3679218",
+   "title": "Factors associated with public-access defibrillator use in public venues: a retrospective registry-based study with field assessments.",
+   "title_zh": "",
+   "abstract": "Early defibrillation is crucial for the survival of patients with out-of-hospital cardiac arrest (OHCA). Despite efforts toward the widespread installation of public access defibrillators (PADs) in crowded areas, bystander defibrillation rates remain low in many countries. This study aims to evaluate key factors associated with PAD utilization. This retrospective cohort study analyzed adult, non-traumatic public OHCA cases in Taichung City from 2023 to 2024 using data from the Taichung Fire Department registry system. AED data were collected from official government websites. Comprehensive on-site assessments of PADs and surveys regarding employee awareness of automated external defibrillators (AEDs) were conducted during field visits. Among 76 venues with registered PADs, 26 (34.2%) had documented PAD use before EMS arrival. Locations in the PAD-used group had a significantly higher number of AEDs per site (57.69% vs. 28.00%, p = 0.011), a greater presence of security staff (96.15% vs. 76.00%, p = 0.028), and higher daily human traffic volume (92.31% vs. 54.00%, p < 0.001). In multivariable logistic regression, none of venue-level factors was statistically significant with PAD use after adjustment. Staff in the PAD-used group demonstrated more positive attitudes toward AED operation by the general public (53.85% vs. 42.49%, p = 0.024). AED availability alone may be insufficient to ensure effective PAD utilization, with no venue-level factors reaching statistical significance after multivariable adjustment. Beyond hardware installation, future policies should focus on improving public and staff awareness and optimizing AED placement to facilitate timely AED retrieval and use.",
+   "abstract_zh": "",
+   "journal": "Resusc Plus",
+   "date": "2026-11-26",
+   "authors": "Kang CW 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3679218/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182538/",
+   "translation": "",
+   "added": "2026-12-21"
   },
   {
    "pmid": "43094246",
@@ -5834,7 +6383,7 @@
    "sources": [
     "pubmed"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0735675726005164/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42994387/",
    "translation": "",
    "added": "2026-12-14"
