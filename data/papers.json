@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "pmid": "43230772",
+   "doi": "10.1186/2046-4053-4-1",
+   "pmcid": "PMC4320440",
+   "title": "Trauma Triage: A Scoping Review Protocol of Definitions and Criteria Across Pre- and In-Hospital Settings.",
+   "title_zh": "",
+   "abstract": "Severe injury (trauma) is a leading cause of death among people under 44, yet no universally accepted definition of trauma exists. Operational criteria for identifying and classifying injured patients vary widely across settings, phases of care and populations. This protocol presents a scoping review to address this gap. To map the definitions and triage criteria used to identify and classify trauma patients in the acute phase, both pre- and in-hospital. The review will follow the Joanna Briggs Institute methodology for scoping reviews and be reported per PRISMA-ScR. Eligibility: individuals of any age with suspected or confirmed physical trauma assessed prehospital or upon acute hospital arrival within 24 hours of injury. prehospital triage and destination rules and in-hospital multidisciplinary team activation criteria. civilian systems in high-income economies. Observational and experimental studies, surveys, consensus statements and guidelines published from 2015 onwards will be eligible regardless of publication language. MEDLINE, EMBASE and the Cochrane Library will be searched, supplemented by reference-list and forward-citation searches. Screening and data charting will be performed in duplicate (Covidence); charted criteria will be inductively coded into conceptual domains (physiological, anatomical, mechanism-based, resource-based, composite). A systematic map of how injured patients are identified and classified across the acute pathway, including variation across adult, paediatric, and geriatric populations, economic considerations and limitations in prehospital-in-hospital alignment, to inform future consensus and triage guidance.",
+   "abstract_zh": "",
+   "journal": "Acta Anaesthesiol Scand",
+   "date": "2027-02-01",
+   "authors": "Kvisselgaard AD 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4320440/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230772/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
   {
    "pmid": "",
    "doi": "10.1016/j.simpat.2026.103373",
@@ -70,6 +93,191 @@
    "added": "2026-12-14"
   },
   {
+   "pmid": "43240466",
+   "doi": "10.1016/j.aucc.2026.101740",
+   "pmcid": "",
+   "title": "Novel prognostic utility of 24-hour lactate burden for predicting mortality after out-of-hospital cardiac arrest.",
+   "title_zh": "",
+   "abstract": "Out-of-hospital cardiac arrest (OHCA) is the leading cause of cardiovascular mortality with ∼10% survival rates. The 24-h lactate area under the curve (lactate AUC0-24) integrates both magnitude and duration of hyperlactataemia and may be a more robust prognostic marker than traditional markers. A retrospective multicentre cohort study was performed using data for consecutive adults admitted to two large health services after resuscitated OHCA with an initially shockable rhythm between 2014 and 2024. Lactate AUC0-24 was calculated using trapezoidal integration. Associations with in-hospital mortality were evaluated using multivariable logistic and multinomial regression. Among 390 patients, the median age was 60.1 years, and 310 (79.5%) were male. In-hospital mortality occurred in 141 (36.2%), comprising 46 circulatory deaths (32.6%) and 95 neurological deaths (67.4%). The median number of lactate measurements was nine (interquartile range: 6-11.2). Nonsurvivors had higher initial lactate (6.4 [3.9-9.2] vs 3.4 [2.0-5.9] mmol/L) and greater lactate AUC0-24 (82 [54-155] vs 45 [32-73] mmol·h/L) (all p < 0.05) than survivors. Per 1-standard deviation increase, lactate AUC0-24 was associated with mortality in the primary adjusted analysis (adjusted odds ratio: 1.94, 95% confidence interval [CI]: 1.07-3.58, p = 0.030), whereas admission lactate was not. Discrimination was numerically higher for lactate AUC0-24 than for admission lactate (ROC AUC: 0.759 vs 0.714; p = 0.061). Adding lactate AUC0-24 to admission lactate improved model fit (Δdeviance = 19.43, p < 0.001). A higher lactate AUC0-24 was strongly associated with circulatory but not neurological death (relative risk ratio: 4.06 vs 1.11 per 1-standard deviation increase). After excluding eight patients who died within 2…",
+   "abstract_zh": "",
+   "journal": "Aust Crit Care",
+   "date": "2026-12-24",
+   "authors": "Ma JR 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240466/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43233390",
+   "doi": "10.1080/10903127.2026.2783808",
+   "pmcid": "",
+   "title": "Epinephrine Versus Advanced Airway Management as the First Post-Defibrillation Intervention in Shockable Out-of-Hospital Cardiac Arrest.",
+   "title_zh": "",
+   "abstract": "To examine outcomes according to whether epinephrine or advanced airway management (AAM) was recorded first after defibrillation in adults with initially shockable out-of-hospital cardiac arrest (OHCA). This observational retrospective cohort study used the All-Japan Utstein Registry (2015-2023). Time zero (T0) was the first defibrillation by emergency medical services. Eligible adults had neither intervention recorded at or before T0 and at least one recorded strictly afterward, before return of spontaneous circulation (ROSC) or hospital arrival. Propensity score matching was exact on calendar year and elapsed minute to the first recorded intervention. The primary outcome was 1-month survival with favorable neurological outcome (Cerebral Performance Category 1 or 2); secondary outcomes were 1-month survival and prehospital ROSC. Risk differences (RDs; AAM-first minus epinephrine-first) were pooled across five imputations. Matching retained an average of 6,441 per group from 28,914 eligible patients. Before matching, neurological outcome and survival proportions were numerically higher with AAM-first. After matching, favorable neurological outcome occurred in 7.2% of AAM-first patients versus 10.0% of epinephrine-first patients (RD, -2.7 percentage points; 95% confidence interval [CI], -3.9 to -1.6). The RDs were -4.4 percentage points (95% CI, -6.0 to -2.9) for 1-month survival and -8.3 (95% CI, -9.7 to -6.9) for prehospital ROSC. Among matched adults with initially shockable OHCA who remained in arrest until the first recorded intervention, 1-month survival with favorable neurological outcome was more frequent with epinephrine recorded first than with AAM recorded first. This association does not establish which intervention should be prioritized.",
+   "abstract_zh": "",
+   "journal": "Prehosp Emerg Care",
+   "date": "2026-12-23",
+   "authors": "Endo S 等",
+   "tags": [
+    "氣道",
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233390/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43239487",
+   "doi": "10.1097/sih.0000000000001001",
+   "pmcid": "",
+   "title": "Simulation-supported Failure Mode and Effects Analysis to Evaluate Cardiac Arrest Preparedness in Ambulatory Settings.",
+   "title_zh": "",
+   "abstract": "Major medical events such as cardiac arrest are uncommon in the ambulatory setting, contributing to inconsistent clinic readiness and low provider confidence in initiating stabilizing treatments. Traditional reactive assessment techniques are insufficient for identifying vulnerabilities in these high-risk, low-frequency events, necessitating a proactive, systems-based approach. We integrated failure mode and effects analysis with in situhigh-fidelity simulation to describe and quantify the potential failure modes associated with out-of-hospital cardiac arrest response in ambulatory medicine clinics. The investigators conducted 12 adult ventricular fibrillation cardiac arrest in situ simulations which were audited through live observation and video review using structured clinical performance and systems-based checklists. Failure modes were developed using a hybrid method, incorporating a prospective review of simulation data and a retrospective analysis of prior clinical safety event data. The interdisciplinary team of investigators determined risk priority numbers based on severity, probability, and detectability. Thirty-one unique failure modes were identified, with 10 categorized as high-risk (risk priority number 60 to 100). About 87% (n = 27) of the failures were identified as targets for proposed interventions, such as longitudinal education and structured training workshops addressing skill decay. Approximately 50% (n = 16) would require system-based changes to address environmental constraints and equipment nonstandardization. Coupling failure mode and effects analysis with in situ simulation provides a systematic, proactive approach for identifying safety threats and possible solutions.",
+   "abstract_zh": "",
+   "journal": "Simul Healthc",
+   "date": "2026-12-23",
+   "authors": "Johnston B 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239487/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43236095",
+   "doi": "10.5772/intechopen.104173",
+   "pmcid": "PMC13852585",
+   "title": "Understanding intubation success in trauma-dominant prehospital care: A Western Cape, South African perspective.",
+   "title_zh": "",
+   "abstract": "Endotracheal intubation is the preferred method for definitive airway management, with first-pass success (FPS) serving as an important quality indicator. South Africa's 2018 clinical practice guidelines introduced novel changes to local prehospital airway management, including mandating rapid sequence induction (RSI), yet post-implementation practices remain unreported. To describe contemporary prehospital intubation practices in the Western Cape, South Africa and evaluate factors associated with FPS following the 2018 clinical practice guideline changes. We conducted a retrospective cohort study of all prehospital endotracheal intubations performed within the Western Cape Government Health and Wellness Emergency Medical Services (EMS) from January 2022 through December 2023. Records were extracted from the electronic EMS database. Multivariable logistic regression analyses assessed factors associated with FPS. A total of 283 intubation cases were analysed, with an FPS rate of 80.9% and an overall success rate of 99.3%. RSI was employed in 84.5% of cases, while both deep-sedation-facilitated intubation and crash intubation occurred in 7.8% of cases. Trauma-related incidents were not associated with lower FPS. Difficult airway classification (OR = 6.80, 95% CI: 3.19-15.41, p < .001) and intubation complications (OR = 9.30, 95% CI: 3.41-27.32, p < .001) were the only factors significantly associated with first-pass failure. The study found a high FPS and overall intubation success rate among South African prehospital providers despite the significant trauma burden managed, possibly reflecting the practice evolution toward RSI utilisation. However, FPS rates remain below pooled emergency department rates. These findings support the imperative for systemic quality enhancem…",
+   "abstract_zh": "",
+   "journal": "Paramedicine",
+   "date": "2026-12-22",
+   "authors": "Brown J 等",
+   "tags": [
+    "氣道"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13852585/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236095/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43226037",
+   "doi": "10.1017/s1047951126125530",
+   "pmcid": "",
+   "title": "Trends in paediatric out-of-hospital cardiac arrest in South Korea, 2009-2023: a nationwide registry-based cross-sectional study.",
+   "title_zh": "",
+   "abstract": "Although global out-of-hospital cardiac arrest survival has improved, paediatric evidence is limited. We conducted a nationwide registry-based study using the Korea Out-of-Hospital Cardiac Arrest Registry (2009-2023). The study population comprised patients younger than 18 years who experienced out-of-hospital cardiac arrest and were transported to a medical facility by emergency medical services. Participants were categorised as infants (<1 year), preschool children(1-5 years), school-aged children (6-12 years), and adolescents (13-17 years). The primary outcome was survival to emergency department discharge. Temporal trends were assessed using linear regression, and associations with survival were evaluated using mixed-effects logistic regression, with results reported as adjusted odds ratios and 95% confidence intervals. Among 8,591 individuals (61.4% male), adolescents comprised the largest proportion (33.4%). Pre-pandemic survival showed a non-significant increasing trend (β, 0.28 [95% confidence interval, -0.03 to 0.58]). Overall survival reached its lowest level of 13.04% in 2023, although the temporal trends during the pandemic were not statistically significant. Survival in public locations decreased during the mid-pandemic period (β, -7.99 [95% confidence interval, -14.66 to -1.31]) and rose in the late-pandemic period (16.79 [4.09 to 29.49]), whereas survival in non-public locations fell in the late-pandemic period (-6.99 [-11.73 to -2.24]). Asphyxia was associated with higher survival, whereas falls and transport-related injuries were associated with lower survival among preschool children, school-aged children, and adolescents. Paediatric and adolescent out-of-hospital cardiac arrest survival in South Korea increased during the pre-pandemic period and reach…",
+   "abstract_zh": "",
+   "journal": "Cardiol Young",
+   "date": "2026-12-22",
+   "authors": "Song H 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226037/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43229892",
+   "doi": "10.1016/j.resuscitation.2025.110637",
+   "pmcid": "PMC12727060",
+   "title": "Bystander Cardiopulmonary Resuscitation and Neurological Outcomes in Drowning-Induced Out-of-Hospital Cardiac Arrest: A Systematic Review.",
+   "title_zh": "",
+   "abstract": "Drowning-induced out-of-hospital cardiac arrest (OHCA) is primarily hypoxic. The optimal bystander cardiopulmonary resuscitation (BCPR) approach, compression-only CPR versus conventional CPR, remains debated. This systematic review followed Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guidelines. We searched PubMed, Embase, Web of Science, and Cochrane Library through March 2026. Observational studies assessing BCPR's impact on neurological outcomes (Cerebral Performance Category 1-2) in drowning-induced OHCA were included. Risk of bias was assessed using the Newcastle-Ottawa Scale. Five observational studies (34,627 patients) were included. Three studies reported that any BCPR was associated with better neurological outcomes than no BCPR. No meta-analysis was performed due to heterogeneity in outcome definitions and effect estimates. Among three comparative studies, two suggested a potential association between conventional CPR and better outcomes in specific subgroups (younger patients and nonmedical drowning in one study; children aged 5-15 years in the other), while one found no statistically significant difference. Any BCPR may be associated with improved neurological outcomes compared with no resuscitation. The direction of evidence suggests that conventional CPR may be associated with better outcomes than compression-only CPR in specific populations, though findings are not entirely consistent. Further high-quality research is warranted.",
+   "abstract_zh": "",
+   "journal": "Emerg Med Int",
+   "date": "2026-12-21",
+   "authors": "Gu H 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12727060/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229892/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43223444",
+   "doi": "10.1016/j.resuscitation.2026.111444",
+   "pmcid": "",
+   "title": "Serial ETCO2 Measurements During Cardiopulmonary Resuscitation: Association with ROSC and Prognostic Relevance to Termination of Resuscitation - A Multicentre Prospective Observational Study.",
+   "title_zh": "",
+   "abstract": "To investigate the association between serial end-tidal carbon dioxide (ETCO2) measurements and return of spontaneous circulation (ROSC) during cardiopulmonary resuscitation (CPR), and their potential prognostic relevance to termination of resuscitation (TOR). This prospective multicentre observational study included adults with nontraumatic cardiac arrest. We monitored ETCO2 after intubation and recorded it every minute until ROSC or resuscitation termination. Discrimination was assessed using receiver operating characteristic curves. Additional analyses assessed measurement timing and the incremental value of ETCO2 change at 10 minutes. Among 516 patients, 246 had in-hospital, and 270 had out-of-hospital cardiac arrest; 151(29.3%) achieved ROSC. Initial ETCO2 was not significantly associated with ROSC in the adjusted model. Outcome-group differences remained significant from minute 3 through minute 30 after Holm adjustment. Unadjusted AUCs at 10,20,and 30 minutes were 0.748,0.803,and 0.899,respectively,with corresponding negative predictive values of 86.5%, 95.3%,and 99.6%. The 30-minute estimate was based on only 10 ROSC events and decreased to 0.793 after excluding terminal-minute measurements. None of the 66 patients with ETCO2 <10 mmHg at minute 20 achieved ROSC (95% CI,0-5.4%). In an exploratory 10-minute analysis, models including current ETCO2, ΔETCO2, and both variables yielded mean internally cross-validated AUCs of 0.704,0.765,and 0.767,respectively. Serial ETCO2 monitoring may provide prognostic information beyond a single initial measurement. However, the unknown interval between cardiac arrest and monitoring initiation precludes interpretation of time-specific thresholds as absolute resuscitation time points. Serial ETCO2 changes may complement clinical a…",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-21",
+   "authors": "Yılmaz G 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223444/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
+   "pmid": "43223443",
+   "doi": "10.1016/j.resuscitation.2026.111443",
+   "pmcid": "",
+   "title": "Temporal Trends in CPR Quality Across Canada Among Adults with Out-of-Hospital Cardiac Arrest: Insights from the Canadian Resuscitation Outcomes Consortium (CanROC).",
+   "title_zh": "",
+   "abstract": "High-quality cardiopulmonary resuscitation (CPR) is a key determinant of out-of-hospital cardiac arrest (OHCA) survival, yet longitudinal trends in CPR quality metrics remain poorly described. We examined temporal trends in CPR quality among non-traumatic OHCA patients treated by Canadian paramedic services using Canadian Resuscitation Outcomes Consortium (CanROC) registry data. We conducted a retrospective cohort study of adult OHCA cases of presumed cardiac etiology in CanROC between January 1, 2016 and December 31, 2023. Primary outcomes were chest compression fraction (CCF), compression rate, and compression depth, summarized as mean ± standard deviation (SD). Temporal trends were assessed using generalized estimating equation models adjusted for clustering by paramedic service. A total of 30,745 adult OHCA cases were included. Overall mean CCF was 0.80 (+/- 0.17), compression rate 109 (+/- 10.8) compressions/minute, and compression depth 5.48 cm (+/- 2.55). Across the study period, mean CPR quality remained stable and within guideline-recommended targets. Small but statistically significant declines were observed in CCF (β = -0.0026/year, 95% CI -0.0038 to -0.0014; p < 0.001) and compression rate (β = -0.51 compressions/min/year, 95% CI -0.57 to -0.44; p < 0.001). Compression depth did not change significantly over time (β = -0.022 cm/year, 95% CI -0.05 to 0.00; p = 0.086). Across eight years of Canadian OHCA data, mean CPR quality metrics remained within guideline targets, with statistically significant but clinically negligible changes over time. Further research examining CPR quality at the patient-level may clarify the need for ongoing CPR quality surveillance in this population.",
+   "abstract_zh": "",
+   "journal": "Resuscitation",
+   "date": "2026-12-21",
+   "authors": "Khattab N 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223443/",
+   "translation": "",
+   "added": "2026-12-28"
+  },
+  {
    "pmid": "43205814",
    "doi": "10.1016/j.resuscitation.2026.111439",
    "pmcid": "",
@@ -110,7 +318,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1016/j.resuscitation.2026.111441",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43205812/",
    "translation": "",
    "added": "2026-12-21"
@@ -133,7 +341,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://injuryprevention.bmj.com/content/injuryprev/early/2026/12/16/ip-2026-046237.full.pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43206112/",
    "translation": "",
    "added": "2026-12-21"
@@ -272,7 +480,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1016/j.resuscitation.2026.111432",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
    "translation": "",
    "added": "2026-12-21"
@@ -295,7 +503,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1016/j.resuscitation.2026.111431",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43192621/",
    "translation": "",
    "added": "2026-12-21"
@@ -363,7 +571,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/trf.70503",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43188713/",
    "translation": "",
    "added": "2026-12-21"
@@ -386,7 +594,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://doi.org/10.1016/j.jacadv.2026.103644",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43186479/",
    "translation": "",
    "added": "2026-12-21"
@@ -429,7 +637,8 @@
     "OHCA"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "europepmc"
    ],
    "oa_pdf": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43216325/",
@@ -454,7 +663,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://www.injuryjournal.com/article/S0020-1383(26)00983-6/pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43198415/",
    "translation": "",
    "added": "2026-12-21"
@@ -474,7 +683,8 @@
     "外傷"
    ],
    "sources": [
-    "pubmed"
+    "pubmed",
+    "europepmc"
    ],
    "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850640/",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43217033/",
@@ -710,6 +920,29 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
    "translation": "",
    "added": "2026-12-14"
+  },
+  {
+   "pmid": "43219495",
+   "doi": "10.4038/bmj.v18i2.52",
+   "pmcid": "PMC11413882",
+   "title": "Resuscitative thoracotomy in Indian emergency departments: Challenges, experience, and learning - A case series.",
+   "title_zh": "",
+   "abstract": "Traumatic Cardiac Arrest (TCA) has historically poor survival outcomes. Resuscitative Thoracotomy (RT) is a life-saving intervention in selected cases of penetrating thoracic trauma but remains rare in Low and Middle-income Countries (LMIC) due to resource constraints. We present two cases of RT performed at a tertiary care center in India for TCA. Case 1: A 27-year-old male presented in cardiac arrest following a self-inflicted stab wound to the left chest. E-FAST revealed cardiac tamponade. RT done in view of TCA. A right ventricular laceration was identified and temporarily controlled, leading to the return of spontaneous circulation (ROSC). The patient underwent definitive surgical repair. Post operatively developing hypoxic-ischemic encephalopathy in intensive care unit due to prolonged cardiac arrest. Eventually succumbed to post operative complications 60 days later. Case 2: A 19-year-old male sustained multiple stab wounds to the chest and deteriorated to cardiac arrest after arrival at the hospital. E-FAST confirmed a cardiac tamponade. Thoracotomy revealed a right ventricular laceration, controlled bleeding and the patient underwent surgical repair with uneventful recovery and with no neurological deficits. These cases highlight the critical role of early recognition, E-FAST, and rapid surgical intervention in TCA. The importance of multidisciplinary collaboration and adherence to Advanced Trauma Life Support (ATLS) principles is emphasized. RT can be successfully performed in low-resource settings with proper training, protocols, and multidisciplinary coordination. Expanding trauma care education and improving prehospital systems may further enhance outcomes for TCA in LMICs.",
+   "abstract_zh": "",
+   "journal": "Trauma Case Rep",
+   "date": "2026-12-07",
+   "authors": "Mohanan AA 等",
+   "tags": [
+    "外傷"
+   ],
+   "sources": [
+    "pubmed",
+    "europepmc"
+   ],
+   "oa_pdf": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413882/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43219495/",
+   "translation": "",
+   "added": "2026-12-28"
   },
   {
    "pmid": "43142240",
@@ -1668,7 +1901,7 @@
     "pubmed",
     "europepmc"
    ],
-   "oa_pdf": "",
+   "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892687/pdf/nihms-2227469.pdf",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43080011/",
    "translation": "",
    "added": "2026-11-30"
@@ -2204,7 +2437,7 @@
    "pmcid": "",
    "title": "Nationwide transcatheter aortic valve implantation rollout and cardiac-origin out-of-hospital cardiac arrest in the elderly.",
    "title_zh": "",
-   "abstract": "",
+   "abstract": "Severe aortic stenosis is increasingly prevalent in elderly adults, contributing to sudden cardiac death. While transcatheter aortic valve implantation (TAVI) improves individual outcomes, its population-level impact on cardiac-origin out-of-hospital cardiac arrest (OHCA) is unclear. We quantified the population-level association between the nationwide introduction of TAVI in Japan and the incidence of cardiac-origin OHCA among elderly adults. We conducted a population-based observational study using the All-Japan Utstein Registry (January 2007-December 2019), including 577 265 OHCA cases (474 300 cardiac-origin, 102 965 non-cardiac-origin) in patients aged ≥80 years. Annual age-standardised and sex-standardised OHCA incidence was calculated. Analyses included: (1) interrupted time-series; (2) difference-in-differences comparing early-adopter versus other prefectures and (3) mixed-effects regression assessing associations between TAVI volume and OHCA incidence. Among 577 265 OHCA cases in adults aged ≥80 years, 474 300 were classified as cardiac-origin and 102 965 as non-cardiac-origin. Age-standardised and sex-standardised cardiac-origin OHCA incidence increased during 2007-2013 (slope 0.068 per 1000 population per year; 95% CI 0.045 to 0.091; p<0.001), followed by an immediate decline in 2014 (level change -0.357 per 1000; 95% CI -0.494 to -0.219; p<0.001) and a subsequent annual decrease of 0.054 per 1000 (95% CI -0.084 to -0.025; p=0.002). The post-2014 decline was greater in prefectures that adopted TAVI early than in other prefectures (difference in post-2014 slopes -0.038 per 1000 per year; 95% CI -0.075 to 0.000; p=0.048). In prefecture-level mixed-effects analyses, each additional 100 TAVI procedures per year was associated with a lower cardiac-origin OHCA inci…",
    "abstract_zh": "",
    "journal": "Heart",
    "date": "2026-11-18",
@@ -2497,6 +2730,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43129010/",
    "translation": "",
    "added": "2026-12-07"
+  },
+  {
+   "pmid": "43110887",
+   "doi": "10.1016/j.burns.2026.108282",
+   "pmcid": "",
+   "title": "Burn-injured casualties in the Swords of Iron war: Patterns, surgical management, and outcomes.",
+   "title_zh": "",
+   "abstract": "Combat-related burns may occur as isolated thermal injuries or as part of severe multisystem trauma. We compared injury patterns, early management, and outcomes among burn and severe trauma casualties during the Swords of Iron War. This retrospective registry-based cohort study included military casualties treated by Israel Defense Forces medical teams from October 27, 2023, to July 31, 2025. Linked prehospital and national trauma-registry data were analyzed. Casualties were classified as burns ± minor trauma, burns plus severe trauma, or severe trauma without burns. Among 5629 casualties assessed, 444 met inclusion criteria: 113 burns ± minor trauma, 66 burns plus severe trauma, and 265 severe trauma without burns. Explosion was the predominant mechanism of injury among burn casualties, accounting for 88.5% of burns ± minor trauma and 93.9% of burns plus severe trauma injuries. Compared with burns ± minor trauma casualties, burns plus severe trauma casualties had higher rates of shock, tourniquet use, whole-blood transfusion, direct operating-room transfer, ICU admission, hospital stay of at least 7 days, rehabilitation discharge, and mortality. Among 179 burn casualties, most burns involved 1-9% total body surface area, and TBSA distribution did not differ between burn groups. Facial burns were common in both groups, while lower-extremity, thoracic, abdominal, head, and spine/back burns were more frequent in burns plus severe trauma. Severe associated trauma, not burn extent alone, should inform battlefield triage and evacuation planning for combat burn casualties. Early distinction between burns ± minor trauma and burns plus severe trauma may improve allocation of operative, ICU, burn-center, and rehabilitation resources.",
+   "abstract_zh": "",
+   "journal": "Burns",
+   "date": "2026-11-15",
+   "authors": "Rittblat M 等",
+   "tags": [
+    "止血帶"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110887/",
+   "translation": "",
+   "added": "2026-12-28"
   },
   {
    "pmid": "43024742",
@@ -5023,7 +5278,7 @@
    "pmcid": "",
    "title": "Paramedic perspectives on organ donation after out-of-hospital cardiac arrest.",
    "title_zh": "",
-   "abstract": "",
+   "abstract": "Organ donation after out-of-hospital cardiac arrest (OHCA) remains limited, with most donors identified in hospital settings. Uncontrolled donation after circulatory death (uDCD) offers a potential pathway to expand the donor pool; however, its feasibility in the out-of-hospital environment is unclear, particularly from a paramedic perspective. The aim of this study was to explore operational paramedics' perceptions of organ donation following OHCA and identify barriers and enablers to implementing out-of-hospital uDCD pathways. Qualitative study using reflexive thematic analysis. Operational paramedics from Australian jurisdictional ambulance services were recruited via purposive and snowball sampling. Participants were registered clinicians authorised for independent practice. Semistructured interviews explored experiences with OHCA, organ donation and uDCD feasibility. Nine paramedics participated (predominantly metropolitan varied experience). Five themes were identified: recognising organ donation opportunities requires experience, clinical judgement and shared decision-making; operational feasibility depends on resources, geography and communication; successful implementation requires integrated systems and organisational support; preparing paramedics and the community for practice change; and balancing ethical responsibilities with patient and family wishes. Organ donation was rarely considered during routine OHCA, although participants most commonly associated donation opportunities with severe intracranial pathology. Decision-making was influenced by cognitive load, team dynamics and clinical experience. Barriers included limited access to donor information, resource constraints, geographic variability and clinician discomfort with end-of-life conversations. En…",
    "abstract_zh": "",
    "journal": "Emerg Med J",
    "date": "2026-10-13",
@@ -27747,7 +28002,8 @@
     "OHCA"
    ],
    "sources": [
-    "europepmc"
+    "europepmc",
+    "pubmed"
    ],
    "oa_pdf": "https://doi.org/10.1016/j.jfma.2026.03.109",
    "url": "https://pubmed.ncbi.nlm.nih.gov/41945057/",
@@ -27927,7 +28183,8 @@
     "OHCA"
    ],
    "sources": [
-    "europepmc"
+    "europepmc",
+    "pubmed"
    ],
    "oa_pdf": "https://doi.org/10.1016/j.jfma.2026.03.146",
    "url": "https://pubmed.ncbi.nlm.nih.gov/41934028/",
@@ -40267,6 +40524,28 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/40880556/",
    "translation": "",
    "added": "2026-07-02"
+  },
+  {
+   "pmid": "40921692",
+   "doi": "10.1016/j.jfma.2025.09.003",
+   "pmcid": "",
+   "title": "Comparative performance of machine learning and conventional scoring systems for neuroprognostication in out-of-hospital cardiac arrest survivors.",
+   "title_zh": "",
+   "abstract": "Accurately predicting the neurological outcomes in out-of-hospital cardiac arrest (OHCA) survivors is crucial. Conventional prediction scores should be validated across different settings. Additionally, machine learning (ML) models may provide improved predictive performance. This study aimed to externally validate these conventional scores and compare their performance with the developed ML model. This multicenter retrospective cohort study included non-traumatic, adult OHCA survivors from the National Taiwan University Hospital Hsinchu and Yunlin Branch Out-of-Hospital Cardiac Arrest Research Database between January 2016 and July 2021. The primary outcome was neurological outcomes at discharge. We externally validated four conventional prediction scores-OHCA, SWAP, PROLOGUE and CAHP-by performing a receiver-operating characteristic (ROC) analysis and using calibration plots. A new ML model was developed using the XGBoost algorithm. The area under the ROC (AUROC) of the conventional scores and ML model was compared using DeLong's test. This study included 1253 non-traumatic adult OHCA survivors, of whom 279 (22.3 %) achieved a favorable neurological outcome. Among the conventional scores, PROLOGUE had the highest AUROC of 0.89, followed by CAHP, OHCA and SWAP (0.84, 0.78, and 0.78, respectively) on the complete dataset. The ML model outperformed the conventional scores, with AUROC slightly higher than the best performing conventional score PROLOGUE (0.94 vs. 0.88, p = 0.032). PROLOGUE was the best performing conventional score. CAHP, although slightly less accurate, used simpler variables. The ML model outperformed the conventional scores, but its advantage over PROLOGUE was not substantial. Clinicians should select predictive tools based on the clinical context.",
+   "abstract_zh": "",
+   "journal": "J Formos Med Assoc",
+   "date": "2025-09-07",
+   "authors": "Chen CH 等",
+   "tags": [
+    "OHCA"
+   ],
+   "sources": [
+    "pubmed"
+   ],
+   "oa_pdf": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40921692/",
+   "translation": "",
+   "added": "2026-12-28"
   },
   {
    "pmid": "41233104",
